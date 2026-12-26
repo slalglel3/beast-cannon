@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/ref_extract/giraffe.png",
+  "name": "giraffe",
+  "x": 257,
+  "y": 30,
+  "w": 252,
+  "h": 162,
+  "orig_w": 1024,
+  "orig_h": 576,
+  "pivot_x": 126.0,
+  "pivot_y": 162.0,
+  "crop_offset": [
+    257,
+    30
+  ],
+  "crop_size": [
+    252,
+    164
+  ]
+}

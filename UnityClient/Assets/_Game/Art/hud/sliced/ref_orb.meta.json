@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/hud/sliced/ref_orb.png",
+  "name": "ref_orb",
+  "x": 742,
+  "y": 327,
+  "w": 262,
+  "h": 239,
+  "orig_w": 1024,
+  "orig_h": 572,
+  "pivot_x": 131.0,
+  "pivot_y": 119.5,
+  "crop_offset": [
+    742,
+    326
+  ],
+  "crop_size": [
+    262,
+    240
+  ]
+}

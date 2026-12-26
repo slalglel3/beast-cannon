@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/ref_extract/eagle.png",
+  "name": "eagle",
+  "x": 513,
+  "y": 220,
+  "w": 252,
+  "h": 160,
+  "orig_w": 1024,
+  "orig_h": 576,
+  "pivot_x": 126.0,
+  "pivot_y": 160.0,
+  "crop_offset": [
+    513,
+    220
+  ],
+  "crop_size": [
+    252,
+    161
+  ]
+}

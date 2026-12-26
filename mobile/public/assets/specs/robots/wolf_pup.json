@@ -1,0 +1,161 @@
+{
+  "id": "wolf_pup",
+  "displayName": "WolfPup",
+  "koreanName": "새끼늑대",
+  "facing": "right",
+  "sourceMode": "derived_from_wolf",
+  "upgradeDropInPath": "AssetPipeline/raw_highres/wolf_pup.png",
+  "fullSize": {
+    "w": 400,
+    "h": 267
+  },
+  "files": {
+    "full": "output/robots/wolf_pup/full.png",
+    "body": "output/robots/wolf_pup/body.png",
+    "turret": "output/robots/wolf_pup/turret.png",
+    "head_part": "output/robots/wolf_pup/head_part.png"
+  },
+  "parts": {
+    "body": {
+      "cropRect": {
+        "x": 0,
+        "y": 0,
+        "w": 400,
+        "h": 267
+      },
+      "pivotInFull": [
+        0.5,
+        0.52
+      ],
+      "turretCutApplied": true
+    },
+    "turret": {
+      "cropRect": {
+        "x": 145,
+        "y": 24,
+        "w": 71,
+        "h": 63
+      },
+      "pivotInFull": [
+        0.46,
+        0.25
+      ],
+      "pivotLocal": [
+        0.5493,
+        0.6786
+      ],
+      "muzzleLocal": [
+        0.2394,
+        0.1276
+      ],
+      "muzzleInFull": [
+        0.405,
+        0.12
+      ]
+    },
+    "head_part": {
+      "cropRect": {
+        "x": 253,
+        "y": 10,
+        "w": 137,
+        "h": 128
+      },
+      "mode": "overlay_crop",
+      "pivotInFull": [
+        0.69,
+        0.26
+      ],
+      "pivotLocal": [
+        0.1679,
+        0.4642
+      ]
+    }
+  },
+  "pivots": {
+    "bodyCenter": [
+      0.5,
+      0.52
+    ],
+    "feetGroundY": 0.94,
+    "turretPivot": [
+      0.46,
+      0.25
+    ],
+    "muzzleTip": [
+      0.405,
+      0.12
+    ],
+    "headPivot": [
+      0.69,
+      0.26
+    ],
+    "jawPivot": [
+      0.84,
+      0.36
+    ],
+    "tailPivot": [
+      0.26,
+      0.38
+    ],
+    "eyePos": [
+      0.85,
+      0.245
+    ],
+    "legPivots": [
+      {
+        "name": "hindNear",
+        "pos": [
+          0.33,
+          0.5
+        ]
+      },
+      {
+        "name": "hindFar",
+        "pos": [
+          0.42,
+          0.58
+        ]
+      },
+      {
+        "name": "frontNear",
+        "pos": [
+          0.61,
+          0.48
+        ]
+      },
+      {
+        "name": "frontFar",
+        "pos": [
+          0.74,
+          0.58
+        ]
+      }
+    ]
+  },
+  "weaponMount": {
+    "turretType": "scout_beacon_pack",
+    "recoilPx": 3,
+    "aimMinDeg": 0,
+    "aimMaxDeg": 0
+  },
+  "motionHints": {
+    "gaitType": "bouncy_pup_trot",
+    "locomotionMode": "quadruped",
+    "strideCycleHz": 2.4,
+    "bodyBobPx": 7,
+    "bodyPitchDeg": 5.0,
+    "tailWaveDeg": 26.0,
+    "roarEvent": "wolf_pup_yip",
+    "roarJawDeg": 20,
+    "roarHeadTiltDeg": -16,
+    "roarDurationSec": 0.65,
+    "idleFidgets": [
+      "tail_wag",
+      "ear_perk",
+      "beacon_blink"
+    ],
+    "specialTriggers": [
+      "bite_detonate"
+    ]
+  }
+}

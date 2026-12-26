@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/hud/sliced/ref_slot.png",
+  "name": "ref_slot",
+  "x": 277,
+  "y": 468,
+  "w": 72,
+  "h": 72,
+  "orig_w": 1024,
+  "orig_h": 572,
+  "pivot_x": 36.0,
+  "pivot_y": 36.0,
+  "crop_offset": [
+    277,
+    468
+  ],
+  "crop_size": [
+    72,
+    72
+  ]
+}

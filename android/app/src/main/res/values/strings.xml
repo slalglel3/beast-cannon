@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Beast Cannon</string>
+    <string name="title_activity_main">Beast Cannon</string>
+    <string name="package_name">com.slalglel.beastcannon</string>
+    <string name="custom_url_scheme">com.slalglel.beastcannon</string>
+</resources>

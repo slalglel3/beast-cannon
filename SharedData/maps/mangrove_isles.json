@@ -1,0 +1,41 @@
+{
+  "mapId": "mangrove_isles",
+  "displayName": "Tropical Mangrove Isles",
+  "width": 1536,
+  "height": 768,
+  "seed": 2002,
+  "baseWaterLevelY": 575,
+  "tideAmplitude": 40,
+  "abyssY": 760,
+  "waterBodies": [
+    { "id": "west_lagoon", "minX": 220, "maxX": 460, "surfaceY": 575 },
+    { "id": "center_channel", "minX": 640, "maxX": 900, "surfaceY": 575 },
+    { "id": "east_lagoon", "minX": 1080, "maxX": 1330, "surfaceY": 575 }
+  ],
+  "boulders": [
+    { "id": "boulder_mid_isle", "x": 550, "y": 465, "radius": 20 },
+    { "id": "boulder_east_isle", "x": 990, "y": 465, "radius": 20 }
+  ],
+  "trees": [
+    { "id": "tree_mangrove_1", "x": 150, "y": 495, "trunkHeight": 90 },
+    { "id": "tree_mangrove_2", "x": 575, "y": 490, "trunkHeight": 92 },
+    { "id": "tree_mangrove_3", "x": 970, "y": 490, "trunkHeight": 92 },
+    { "id": "tree_mangrove_4", "x": 1390, "y": 495, "trunkHeight": 88 }
+  ],
+  "bushes": [
+    { "id": "bush_1", "x": 180, "y": 500, "radius": 34 },
+    { "id": "bush_2", "x": 510, "y": 495, "radius": 34 },
+    { "id": "bush_3", "x": 1020, "y": 495, "radius": 34 },
+    { "id": "bush_4", "x": 1360, "y": 500, "radius": 34 }
+  ],
+  "spawnPoints": [
+    { "x": 130, "y": 460, "teamHint": 0 },
+    { "x": 340, "y": 530, "teamHint": 0 },
+    { "x": 540, "y": 460, "teamHint": 0 },
+    { "x": 740, "y": 535, "teamHint": 0 },
+    { "x": 820, "y": 535, "teamHint": 1 },
+    { "x": 985, "y": 460, "teamHint": 1 },
+    { "x": 1200, "y": 530, "teamHint": 1 },
+    { "x": 1410, "y": 460, "teamHint": 1 }
+  ]
+}

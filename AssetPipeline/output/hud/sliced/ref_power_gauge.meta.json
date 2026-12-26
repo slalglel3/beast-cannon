@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/hud/sliced/ref_power_gauge.png",
+  "name": "ref_power_gauge",
+  "x": 266,
+  "y": 357,
+  "w": 490,
+  "h": 109,
+  "orig_w": 1024,
+  "orig_h": 572,
+  "pivot_x": 245.0,
+  "pivot_y": 54.5,
+  "crop_offset": [
+    266,
+    354
+  ],
+  "crop_size": [
+    490,
+    112
+  ]
+}

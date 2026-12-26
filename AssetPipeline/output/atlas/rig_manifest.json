@@ -1,0 +1,4109 @@
+{
+  "schemaVersion": "2.0",
+  "project": "BeastCannon",
+  "bloodlessPolicy": {
+    "hasVisualBlood": false,
+    "rule": "All-ages eco-mecha robots. Shark BleedStatusEffect uses amber/brass leak alert icons & pulsing orb rim only.",
+    "bleedIcons": [
+      "hud/icons/icon_bleed_alert",
+      "hud/icons/icon_bleed_warning_tri",
+      "hud/icons/icon_leak_wave"
+    ],
+    "bleedOrbOverlay": "hud/orb_bleed_rim_alert"
+  },
+  "atlases": {
+    "robots": {
+      "image": "atlas/robots_atlas.png",
+      "meta": "atlas/robots_atlas.json",
+      "width": 4096,
+      "height": 2336,
+      "frameCount": 53
+    },
+    "hudProps": {
+      "image": "atlas/hud_props_atlas.png",
+      "meta": "atlas/hud_props_atlas.json",
+      "width": 2048,
+      "height": 2048,
+      "frameCount": 50
+    }
+  },
+  "robots": {
+    "lion": {
+      "id": "lion",
+      "parts": {
+        "body": "output/robots/lion/body.png",
+        "full": "output/robots/lion/full.png",
+        "head_part": "output/robots/lion/head_part.png",
+        "turret": "output/robots/lion/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/lion/body",
+        "full": "robots/lion/full",
+        "head_part": "robots/lion/head_part",
+        "turret": "robots/lion/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "lion",
+        "displayName": "Lion",
+        "koreanName": "사자",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/lion.png",
+        "fullSize": {
+          "w": 620,
+          "h": 447
+        },
+        "files": {
+          "full": "output/robots/lion/full.png",
+          "body": "output/robots/lion/body.png",
+          "turret": "output/robots/lion/turret.png",
+          "head_part": "output/robots/lion/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 620,
+              "h": 447
+            },
+            "pivotInFull": [
+              0.5,
+              0.56
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 184,
+              "y": 8,
+              "w": 326,
+              "h": 161
+            },
+            "pivotInFull": [
+              0.435,
+              0.25
+            ],
+            "pivotLocal": [
+              0.2629,
+              0.6444
+            ],
+            "muzzleLocal": [
+              0.9285,
+              0.103
+            ],
+            "muzzleInFull": [
+              0.785,
+              0.055
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 361,
+              "y": 73,
+              "w": 251,
+              "h": 255
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.66,
+              0.42
+            ],
+            "pivotLocal": [
+              0.192,
+              0.45
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.5,
+            0.56
+          ],
+          "feetGroundY": 0.955,
+          "turretPivot": [
+            0.435,
+            0.25
+          ],
+          "muzzleTip": [
+            0.785,
+            0.055
+          ],
+          "headPivot": [
+            0.66,
+            0.42
+          ],
+          "jawPivot": [
+            0.86,
+            0.51
+          ],
+          "tailPivot": [
+            0.27,
+            0.46
+          ],
+          "eyePos": [
+            0.875,
+            0.375
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.32,
+                0.54
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.42,
+                0.65
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.59,
+                0.51
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.75,
+                0.65
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "dorsal_golden_cannon",
+          "recoilPx": 10,
+          "aimMinDeg": -20,
+          "aimMaxDeg": 68
+        },
+        "motionHints": {
+          "gaitType": "predatory_stride",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 1.35,
+          "bodyBobPx": 6,
+          "bodyPitchDeg": 3.5,
+          "maneSwayDeg": 4.0,
+          "tailWaveDeg": 16.0,
+          "roarEvent": "lion_roar",
+          "roarJawDeg": 24,
+          "roarHeadTiltDeg": -10,
+          "roarDurationSec": 1.2,
+          "idleFidgets": [
+            "mane_shake",
+            "tail_flick",
+            "jaw_snarl",
+            "chest_breath"
+          ],
+          "specialTriggers": [
+            "crit_roar_shockwave"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 2436,
+          "y": 6,
+          "w": 620,
+          "h": 447,
+          "u0": 0.594727,
+          "v0": 0.002568,
+          "u1": 0.746094,
+          "v1": 0.193921
+        },
+        "full": {
+          "x": 3062,
+          "y": 6,
+          "w": 620,
+          "h": 447,
+          "u0": 0.747559,
+          "v0": 0.002568,
+          "u1": 0.898926,
+          "v1": 0.193921
+        },
+        "head_part": {
+          "x": 1174,
+          "y": 1886,
+          "w": 251,
+          "h": 255,
+          "u0": 0.286621,
+          "v0": 0.807363,
+          "u1": 0.3479,
+          "v1": 0.916524
+        },
+        "turret": {
+          "x": 3301,
+          "y": 1886,
+          "w": 326,
+          "h": 161,
+          "u0": 0.805908,
+          "v0": 0.807363,
+          "u1": 0.885498,
+          "v1": 0.876284
+        }
+      }
+    },
+    "giraffe": {
+      "id": "giraffe",
+      "parts": {
+        "body": "output/robots/giraffe/body.png",
+        "full": "output/robots/giraffe/full.png",
+        "head_part": "output/robots/giraffe/head_part.png",
+        "turret": "output/robots/giraffe/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/giraffe/body",
+        "full": "robots/giraffe/full",
+        "head_part": "robots/giraffe/head_part",
+        "turret": "robots/giraffe/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "giraffe",
+        "displayName": "Giraffe",
+        "koreanName": "기린",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/giraffe.png",
+        "fullSize": {
+          "w": 583,
+          "h": 620
+        },
+        "files": {
+          "full": "output/robots/giraffe/full.png",
+          "body": "output/robots/giraffe/body.png",
+          "turret": "output/robots/giraffe/turret.png",
+          "head_part": "output/robots/giraffe/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 583,
+              "h": 620
+            },
+            "pivotInFull": [
+              0.41,
+              0.55
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 83,
+              "y": 42,
+              "w": 325,
+              "h": 233
+            },
+            "pivotInFull": [
+              0.32,
+              0.33
+            ],
+            "pivotLocal": [
+              0.3186,
+              0.6979
+            ],
+            "muzzleLocal": [
+              0.9465,
+              0.0858
+            ],
+            "muzzleInFull": [
+              0.67,
+              0.1
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 412,
+              "y": 8,
+              "w": 163,
+              "h": 165
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.78,
+              0.18
+            ],
+            "pivotLocal": [
+              0.2622,
+              0.6279
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.41,
+            0.55
+          ],
+          "feetGroundY": 0.965,
+          "turretPivot": [
+            0.32,
+            0.33
+          ],
+          "muzzleTip": [
+            0.67,
+            0.1
+          ],
+          "headPivot": [
+            0.78,
+            0.18
+          ],
+          "neckPivot": [
+            0.54,
+            0.46
+          ],
+          "jawPivot": [
+            0.89,
+            0.21
+          ],
+          "tailPivot": [
+            0.16,
+            0.52
+          ],
+          "eyePos": [
+            0.84,
+            0.14
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.22,
+                0.58
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.32,
+                0.59
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.49,
+                0.56
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.58,
+                0.57
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "dorsal_rail_cannon",
+          "recoilPx": 11,
+          "aimMinDeg": -10,
+          "aimMaxDeg": 88
+        },
+        "motionHints": {
+          "gaitType": "long_leg_amble",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 0.95,
+          "bodyBobPx": 5,
+          "bodyPitchDeg": 2.5,
+          "neckSwingDeg": 8.5,
+          "tailWaveDeg": 12.0,
+          "roarEvent": "giraffe_hum_snort",
+          "roarJawDeg": 10,
+          "roarHeadTiltDeg": 12,
+          "roarDurationSec": 0.95,
+          "idleFidgets": [
+            "neck_bob",
+            "ear_flick",
+            "look_horizon",
+            "tail_swish"
+          ],
+          "specialTriggers": [
+            "high_angle_brace"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 6,
+          "y": 6,
+          "w": 583,
+          "h": 620,
+          "u0": 0.001465,
+          "v0": 0.002568,
+          "u1": 0.143799,
+          "v1": 0.267979
+        },
+        "full": {
+          "x": 595,
+          "y": 6,
+          "w": 583,
+          "h": 620,
+          "u0": 0.145264,
+          "v0": 0.002568,
+          "u1": 0.287598,
+          "v1": 0.267979
+        },
+        "head_part": {
+          "x": 3132,
+          "y": 1886,
+          "w": 163,
+          "h": 165,
+          "u0": 0.764648,
+          "v0": 0.807363,
+          "u1": 0.804443,
+          "v1": 0.877997
+        },
+        "turret": {
+          "x": 1431,
+          "y": 1886,
+          "w": 325,
+          "h": 233,
+          "u0": 0.349365,
+          "v0": 0.807363,
+          "u1": 0.428711,
+          "v1": 0.907106
+        }
+      }
+    },
+    "elephant": {
+      "id": "elephant",
+      "parts": {
+        "body": "output/robots/elephant/body.png",
+        "full": "output/robots/elephant/full.png",
+        "head_part": "output/robots/elephant/head_part.png",
+        "turret": "output/robots/elephant/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/elephant/body",
+        "full": "robots/elephant/full",
+        "head_part": "robots/elephant/head_part",
+        "turret": "robots/elephant/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "elephant",
+        "displayName": "Elephant",
+        "koreanName": "코끼리",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/elephant.png",
+        "fullSize": {
+          "w": 620,
+          "h": 431
+        },
+        "files": {
+          "full": "output/robots/elephant/full.png",
+          "body": "output/robots/elephant/body.png",
+          "turret": "output/robots/elephant/turret.png",
+          "head_part": "output/robots/elephant/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 620,
+              "h": 431
+            },
+            "pivotInFull": [
+              0.42,
+              0.53
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 113,
+              "y": 8,
+              "w": 278,
+              "h": 125
+            },
+            "pivotInFull": [
+              0.31,
+              0.21
+            ],
+            "pivotLocal": [
+              0.2849,
+              0.6601
+            ],
+            "muzzleLocal": [
+              0.9317,
+              0.2463
+            ],
+            "muzzleInFull": [
+              0.6,
+              0.09
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 262,
+              "y": 73,
+              "w": 350,
+              "h": 285
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.63,
+              0.36
+            ],
+            "pivotLocal": [
+              0.3674,
+              0.2883
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.42,
+            0.53
+          ],
+          "feetGroundY": 0.955,
+          "turretPivot": [
+            0.31,
+            0.21
+          ],
+          "muzzleTip": [
+            0.6,
+            0.09
+          ],
+          "trunkPivot": [
+            0.72,
+            0.44
+          ],
+          "trunkMuzzleTip": [
+            0.96,
+            0.575
+          ],
+          "headPivot": [
+            0.63,
+            0.36
+          ],
+          "jawPivot": [
+            0.73,
+            0.51
+          ],
+          "tailPivot": [
+            0.11,
+            0.45
+          ],
+          "eyePos": [
+            0.685,
+            0.37
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.16,
+                0.53
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.29,
+                0.62
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.47,
+                0.52
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.6,
+                0.59
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "dual_dorsal_and_trunk_cannon",
+          "recoilPx": 13,
+          "aimMinDeg": -15,
+          "aimMaxDeg": 72
+        },
+        "motionHints": {
+          "gaitType": "heavy_four_beat_stomp",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 0.8,
+          "bodyBobPx": 4,
+          "bodyPitchDeg": 2.0,
+          "trunkSwingDeg": 14.0,
+          "earFlapDeg": 10.0,
+          "tailWaveDeg": 8.0,
+          "roarEvent": "elephant_trumpet",
+          "roarJawDeg": 14,
+          "roarHeadTiltDeg": -14,
+          "roarDurationSec": 1.35,
+          "idleFidgets": [
+            "ear_flap",
+            "trunk_sway",
+            "weight_shift"
+          ],
+          "specialTriggers": [
+            "ground_tremor_step"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 6,
+          "y": 632,
+          "w": 620,
+          "h": 431,
+          "u0": 0.001465,
+          "v0": 0.270548,
+          "u1": 0.152832,
+          "v1": 0.455051
+        },
+        "full": {
+          "x": 632,
+          "y": 632,
+          "w": 620,
+          "h": 431,
+          "u0": 0.154297,
+          "v0": 0.270548,
+          "u1": 0.305664,
+          "v1": 0.455051
+        },
+        "head_part": {
+          "x": 6,
+          "y": 1886,
+          "w": 350,
+          "h": 285,
+          "u0": 0.001465,
+          "v0": 0.807363,
+          "u1": 0.086914,
+          "v1": 0.929366
+        },
+        "turret": {
+          "x": 2012,
+          "y": 2177,
+          "w": 278,
+          "h": 125,
+          "u0": 0.491211,
+          "v0": 0.931935,
+          "u1": 0.559082,
+          "v1": 0.985445
+        }
+      }
+    },
+    "turtle": {
+      "id": "turtle",
+      "parts": {
+        "body": "output/robots/turtle/body.png",
+        "full": "output/robots/turtle/full.png",
+        "head_part": "output/robots/turtle/head_part.png",
+        "turret": "output/robots/turtle/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/turtle/body",
+        "full": "robots/turtle/full",
+        "head_part": "robots/turtle/head_part",
+        "turret": "robots/turtle/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "turtle",
+        "displayName": "Turtle",
+        "koreanName": "거북이",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/turtle.png",
+        "fullSize": {
+          "w": 620,
+          "h": 474
+        },
+        "files": {
+          "full": "output/robots/turtle/full.png",
+          "body": "output/robots/turtle/body.png",
+          "turret": "output/robots/turtle/turret.png",
+          "head_part": "output/robots/turtle/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 620,
+              "h": 474
+            },
+            "pivotInFull": [
+              0.42,
+              0.54
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 163,
+              "y": 8,
+              "w": 370,
+              "h": 131
+            },
+            "pivotInFull": [
+              0.45,
+              0.17
+            ],
+            "pivotLocal": [
+              0.3135,
+              0.554
+            ],
+            "muzzleLocal": [
+              0.9586,
+              0.156
+            ],
+            "muzzleInFull": [
+              0.835,
+              0.06
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 417,
+              "y": 189,
+              "w": 192,
+              "h": 144
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.69,
+              0.56
+            ],
+            "pivotLocal": [
+              0.0562,
+              0.5308
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.42,
+            0.54
+          ],
+          "feetGroundY": 0.955,
+          "turretPivot": [
+            0.45,
+            0.17
+          ],
+          "muzzleTip": [
+            0.835,
+            0.06
+          ],
+          "headPivot": [
+            0.69,
+            0.56
+          ],
+          "jawPivot": [
+            0.89,
+            0.59
+          ],
+          "tailPivot": [
+            0.11,
+            0.65
+          ],
+          "eyePos": [
+            0.875,
+            0.5
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.16,
+                0.68
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.42,
+                0.72
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.54,
+                0.67
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.81,
+                0.66
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "shell_tank_turret",
+          "recoilPx": 9,
+          "aimMinDeg": -10,
+          "aimMaxDeg": 65
+        },
+        "motionHints": {
+          "gaitType": "slow_waddle",
+          "locomotionMode": "amphibious",
+          "strideCycleHz": 0.7,
+          "bodyBobPx": 2.5,
+          "bodyPitchDeg": 2.2,
+          "headRetractPx": 68,
+          "tailWaveDeg": 6.0,
+          "roarEvent": "turtle_hiss_peek",
+          "roarJawDeg": 10,
+          "roarHeadTiltDeg": 5,
+          "roarDurationSec": 0.85,
+          "idleFidgets": [
+            "head_peek",
+            "blink",
+            "shell_settle"
+          ],
+          "specialTriggers": [
+            "shell_retract_defense",
+            "shell_deploy_attack"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 1184,
+          "y": 6,
+          "w": 620,
+          "h": 474,
+          "u0": 0.289062,
+          "v0": 0.002568,
+          "u1": 0.44043,
+          "v1": 0.205479
+        },
+        "full": {
+          "x": 1810,
+          "y": 6,
+          "w": 620,
+          "h": 474,
+          "u0": 0.441895,
+          "v0": 0.002568,
+          "u1": 0.593262,
+          "v1": 0.205479
+        },
+        "head_part": {
+          "x": 228,
+          "y": 2177,
+          "w": 192,
+          "h": 144,
+          "u0": 0.055664,
+          "v0": 0.931935,
+          "u1": 0.102539,
+          "v1": 0.993579
+        },
+        "turret": {
+          "x": 1159,
+          "y": 2177,
+          "w": 370,
+          "h": 131,
+          "u0": 0.282959,
+          "v0": 0.931935,
+          "u1": 0.373291,
+          "v1": 0.988014
+        }
+      }
+    },
+    "chameleon": {
+      "id": "chameleon",
+      "parts": {
+        "body": "output/robots/chameleon/body.png",
+        "full": "output/robots/chameleon/full.png",
+        "head_part": "output/robots/chameleon/head_part.png",
+        "turret": "output/robots/chameleon/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/chameleon/body",
+        "full": "robots/chameleon/full",
+        "head_part": "robots/chameleon/head_part",
+        "turret": "robots/chameleon/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "chameleon",
+        "displayName": "Chameleon",
+        "koreanName": "카멜레온",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/chameleon.png",
+        "fullSize": {
+          "w": 620,
+          "h": 416
+        },
+        "files": {
+          "full": "output/robots/chameleon/full.png",
+          "body": "output/robots/chameleon/body.png",
+          "turret": "output/robots/chameleon/turret.png",
+          "head_part": "output/robots/chameleon/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 620,
+              "h": 416
+            },
+            "pivotInFull": [
+              0.5,
+              0.56
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 198,
+              "y": 8,
+              "w": 328,
+              "h": 131
+            },
+            "pivotInFull": [
+              0.48,
+              0.22
+            ],
+            "pivotLocal": [
+              0.3037,
+              0.6376
+            ],
+            "muzzleLocal": [
+              0.9558,
+              0.1771
+            ],
+            "muzzleInFull": [
+              0.825,
+              0.075
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 435,
+              "y": 109,
+              "w": 177,
+              "h": 197
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.73,
+              0.48
+            ],
+            "pivotLocal": [
+              0.0994,
+              0.4603
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.5,
+            0.56
+          ],
+          "feetGroundY": 0.945,
+          "turretPivot": [
+            0.48,
+            0.22
+          ],
+          "muzzleTip": [
+            0.825,
+            0.075
+          ],
+          "headPivot": [
+            0.73,
+            0.48
+          ],
+          "jawPivot": [
+            0.88,
+            0.57
+          ],
+          "tailPivot": [
+            0.27,
+            0.63
+          ],
+          "eyePos": [
+            0.83,
+            0.48
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.36,
+                0.63
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.49,
+                0.68
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.64,
+                0.62
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.76,
+                0.68
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "optical_plasma_cannon",
+          "recoilPx": 8,
+          "aimMinDeg": -12,
+          "aimMaxDeg": 72
+        },
+        "motionHints": {
+          "gaitType": "jerky_leaf_step",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 0.85,
+          "bodyBobPx": 3.5,
+          "bodyPitchDeg": 3.0,
+          "tailFlexDeg": 18.0,
+          "eyeScanDeg": 35.0,
+          "roarEvent": "chameleon_tongue_flick",
+          "roarJawDeg": 14,
+          "roarHeadTiltDeg": 4,
+          "roarDurationSec": 0.75,
+          "idleFidgets": [
+            "dome_eye_scan",
+            "tail_coil_pulse",
+            "stealth_shimmer",
+            "rock_sway"
+          ],
+          "specialTriggers": [
+            "stealth_fade",
+            "stealth_break"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 6,
+          "y": 1069,
+          "w": 620,
+          "h": 416,
+          "u0": 0.001465,
+          "v0": 0.45762,
+          "u1": 0.152832,
+          "v1": 0.635702
+        },
+        "full": {
+          "x": 632,
+          "y": 1069,
+          "w": 620,
+          "h": 416,
+          "u0": 0.154297,
+          "v0": 0.45762,
+          "u1": 0.305664,
+          "v1": 0.635702
+        },
+        "head_part": {
+          "x": 1989,
+          "y": 1886,
+          "w": 177,
+          "h": 197,
+          "u0": 0.485596,
+          "v0": 0.807363,
+          "u1": 0.528809,
+          "v1": 0.891695
+        },
+        "turret": {
+          "x": 1535,
+          "y": 2177,
+          "w": 328,
+          "h": 131,
+          "u0": 0.374756,
+          "v0": 0.931935,
+          "u1": 0.454834,
+          "v1": 0.988014
+        }
+      }
+    },
+    "leopard": {
+      "id": "leopard",
+      "parts": {
+        "body": "output/robots/leopard/body.png",
+        "full": "output/robots/leopard/full.png",
+        "head_part": "output/robots/leopard/head_part.png",
+        "turret": "output/robots/leopard/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/leopard/body",
+        "full": "robots/leopard/full",
+        "head_part": "robots/leopard/head_part",
+        "turret": "robots/leopard/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "leopard",
+        "displayName": "Leopard",
+        "koreanName": "표범",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/leopard.png",
+        "fullSize": {
+          "w": 620,
+          "h": 389
+        },
+        "files": {
+          "full": "output/robots/leopard/full.png",
+          "body": "output/robots/leopard/body.png",
+          "turret": "output/robots/leopard/turret.png",
+          "head_part": "output/robots/leopard/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 620,
+              "h": 389
+            },
+            "pivotInFull": [
+              0.54,
+              0.5
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 203,
+              "y": 8,
+              "w": 299,
+              "h": 122
+            },
+            "pivotInFull": [
+              0.46,
+              0.21
+            ],
+            "pivotLocal": [
+              0.2749,
+              0.604
+            ],
+            "muzzleLocal": [
+              0.9592,
+              0.2214
+            ],
+            "muzzleInFull": [
+              0.79,
+              0.09
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 466,
+              "y": 109,
+              "w": 146,
+              "h": 142
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.77,
+              0.4
+            ],
+            "pivotLocal": [
+              0.0781,
+              0.3282
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.54,
+            0.5
+          ],
+          "feetGroundY": 0.955,
+          "turretPivot": [
+            0.46,
+            0.21
+          ],
+          "muzzleTip": [
+            0.79,
+            0.09
+          ],
+          "muzzleTipUpper": [
+            0.67,
+            0.045
+          ],
+          "headPivot": [
+            0.77,
+            0.4
+          ],
+          "jawPivot": [
+            0.9,
+            0.54
+          ],
+          "tailPivot": [
+            0.29,
+            0.4
+          ],
+          "eyePos": [
+            0.9,
+            0.41
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.31,
+                0.48
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.44,
+                0.57
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.62,
+                0.47
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.75,
+                0.57
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "twin_golden_cannons",
+          "recoilPx": 10,
+          "aimMinDeg": -18,
+          "aimMaxDeg": 68
+        },
+        "motionHints": {
+          "gaitType": "prowling_trot",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 1.65,
+          "bodyBobPx": 5.5,
+          "bodyPitchDeg": 4.5,
+          "spineFlex": 0.14,
+          "tailWaveDeg": 22.0,
+          "roarEvent": "leopard_growl_hiss",
+          "roarJawDeg": 20,
+          "roarHeadTiltDeg": -6,
+          "roarDurationSec": 0.9,
+          "idleFidgets": [
+            "tail_whip",
+            "crouch_breathe",
+            "ear_twitch",
+            "snarl"
+          ],
+          "specialTriggers": [
+            "parabolic_jump_stretch"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 6,
+          "y": 1491,
+          "w": 620,
+          "h": 389,
+          "u0": 0.001465,
+          "v0": 0.638271,
+          "u1": 0.152832,
+          "v1": 0.804795
+        },
+        "full": {
+          "x": 632,
+          "y": 1491,
+          "w": 620,
+          "h": 389,
+          "u0": 0.154297,
+          "v0": 0.638271,
+          "u1": 0.305664,
+          "v1": 0.804795
+        },
+        "head_part": {
+          "x": 426,
+          "y": 2177,
+          "w": 146,
+          "h": 142,
+          "u0": 0.104004,
+          "v0": 0.931935,
+          "u1": 0.139648,
+          "v1": 0.992723
+        },
+        "turret": {
+          "x": 2481,
+          "y": 2177,
+          "w": 299,
+          "h": 122,
+          "u0": 0.605713,
+          "v0": 0.931935,
+          "u1": 0.678711,
+          "v1": 0.984161
+        }
+      }
+    },
+    "eagle": {
+      "id": "eagle",
+      "parts": {
+        "body": "output/robots/eagle/body.png",
+        "full": "output/robots/eagle/full.png",
+        "head_part": "output/robots/eagle/head_part.png",
+        "turret": "output/robots/eagle/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/eagle/body",
+        "full": "robots/eagle/full",
+        "head_part": "robots/eagle/head_part",
+        "turret": "robots/eagle/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "eagle",
+        "displayName": "Eagle",
+        "koreanName": "독수리",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/eagle.png",
+        "fullSize": {
+          "w": 620,
+          "h": 429
+        },
+        "files": {
+          "full": "output/robots/eagle/full.png",
+          "body": "output/robots/eagle/body.png",
+          "turret": "output/robots/eagle/turret.png",
+          "head_part": "output/robots/eagle/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 620,
+              "h": 429
+            },
+            "pivotInFull": [
+              0.54,
+              0.58
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 391,
+              "y": 259,
+              "w": 219,
+              "h": 80
+            },
+            "pivotInFull": [
+              0.73,
+              0.69
+            ],
+            "pivotLocal": [
+              0.2813,
+              0.4626
+            ],
+            "muzzleLocal": [
+              0.9607,
+              0.409
+            ],
+            "muzzleInFull": [
+              0.97,
+              0.68
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 363,
+              "y": 143,
+              "w": 181,
+              "h": 116
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.64,
+              0.48
+            ],
+            "pivotLocal": [
+              0.1867,
+              0.5424
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.54,
+            0.58
+          ],
+          "feetGroundY": 0.96,
+          "turretPivot": [
+            0.73,
+            0.69
+          ],
+          "muzzleTip": [
+            0.97,
+            0.68
+          ],
+          "headPivot": [
+            0.64,
+            0.48
+          ],
+          "jawPivot": [
+            0.79,
+            0.46
+          ],
+          "tailPivot": [
+            0.38,
+            0.65
+          ],
+          "eyePos": [
+            0.785,
+            0.425
+          ],
+          "wingPivots": [
+            {
+              "name": "nearWing",
+              "pos": [
+                0.57,
+                0.46
+              ]
+            },
+            {
+              "name": "farWing",
+              "pos": [
+                0.6,
+                0.39
+              ]
+            }
+          ],
+          "legPivots": [
+            {
+              "name": "nearLeg",
+              "pos": [
+                0.49,
+                0.66
+              ]
+            },
+            {
+              "name": "farLeg",
+              "pos": [
+                0.59,
+                0.68
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "under_wing_cannon",
+          "recoilPx": 9,
+          "aimMinDeg": -35,
+          "aimMaxDeg": 45
+        },
+        "motionHints": {
+          "gaitType": "wingbeat_glide",
+          "locomotionMode": "airborne",
+          "strideCycleHz": 2.1,
+          "bodyBobPx": 8,
+          "bodyPitchDeg": 4.5,
+          "wingFlapDeg": 24.0,
+          "tailWaveDeg": 8.0,
+          "roarEvent": "eagle_screech",
+          "roarJawDeg": 20,
+          "roarHeadTiltDeg": -14,
+          "roarDurationSec": 1.0,
+          "idleFidgets": [
+            "wing_adjust",
+            "crest_raise",
+            "head_scan",
+            "talon_curl"
+          ],
+          "specialTriggers": [
+            "airborne_crash_tumble",
+            "dive_glide"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 1258,
+          "y": 632,
+          "w": 620,
+          "h": 429,
+          "u0": 0.307129,
+          "v0": 0.270548,
+          "u1": 0.458496,
+          "v1": 0.454195
+        },
+        "full": {
+          "x": 1884,
+          "y": 632,
+          "w": 620,
+          "h": 429,
+          "u0": 0.459961,
+          "v0": 0.270548,
+          "u1": 0.611328,
+          "v1": 0.454195
+        },
+        "head_part": {
+          "x": 2992,
+          "y": 2177,
+          "w": 181,
+          "h": 116,
+          "u0": 0.730469,
+          "v0": 0.931935,
+          "u1": 0.774658,
+          "v1": 0.981592
+        },
+        "turret": {
+          "x": 3428,
+          "y": 2177,
+          "w": 219,
+          "h": 80,
+          "u0": 0.836914,
+          "v0": 0.931935,
+          "u1": 0.890381,
+          "v1": 0.966182
+        }
+      }
+    },
+    "rhinoceros": {
+      "id": "rhinoceros",
+      "parts": {
+        "body": "output/robots/rhinoceros/body.png",
+        "full": "output/robots/rhinoceros/full.png",
+        "head_part": "output/robots/rhinoceros/head_part.png",
+        "turret": "output/robots/rhinoceros/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/rhinoceros/body",
+        "full": "robots/rhinoceros/full",
+        "head_part": "robots/rhinoceros/head_part",
+        "turret": "robots/rhinoceros/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "rhinoceros",
+        "displayName": "Rhinoceros",
+        "koreanName": "코뿔소",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/rhinoceros.png",
+        "fullSize": {
+          "w": 600,
+          "h": 411
+        },
+        "files": {
+          "full": "output/robots/rhinoceros/full.png",
+          "body": "output/robots/rhinoceros/body.png",
+          "turret": "output/robots/rhinoceros/turret.png",
+          "head_part": "output/robots/rhinoceros/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 411
+            },
+            "pivotInFull": [
+              0.48,
+              0.54
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 140,
+              "y": 10,
+              "w": 200,
+              "h": 121
+            },
+            "pivotInFull": [
+              0.33,
+              0.21
+            ],
+            "pivotLocal": [
+              0.29,
+              0.6307
+            ],
+            "muzzleLocal": [
+              0.845,
+              0.274
+            ],
+            "muzzleInFull": [
+              0.515,
+              0.105
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 369,
+              "y": 92,
+              "w": 221,
+              "h": 233
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.65,
+              0.48
+            ],
+            "pivotLocal": [
+              0.095,
+              0.4518
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.48,
+            0.54
+          ],
+          "feetGroundY": 0.955,
+          "turretPivot": [
+            0.33,
+            0.21
+          ],
+          "muzzleTip": [
+            0.515,
+            0.105
+          ],
+          "headPivot": [
+            0.65,
+            0.48
+          ],
+          "jawPivot": [
+            0.8,
+            0.68
+          ],
+          "tailPivot": [
+            0.12,
+            0.44
+          ],
+          "eyePos": [
+            0.745,
+            0.5
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.17,
+                0.62
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.29,
+                0.7
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.49,
+                0.6
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.66,
+                0.7
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "dorsal_mortar_cannon",
+          "recoilPx": 11,
+          "aimMinDeg": -12,
+          "aimMaxDeg": 68
+        },
+        "motionHints": {
+          "gaitType": "heavy_trot_charge",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 1.05,
+          "bodyBobPx": 6,
+          "bodyPitchDeg": 3.0,
+          "tailWaveDeg": 12.0,
+          "roarEvent": "rhino_snort",
+          "roarJawDeg": 8,
+          "roarHeadTiltDeg": 10,
+          "roarDurationSec": 0.95,
+          "idleFidgets": [
+            "ear_flick",
+            "nostril_steam",
+            "horn_toss",
+            "weight_shift"
+          ],
+          "specialTriggers": [
+            "ram_charge_gallop",
+            "steam_snort_puff"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 1258,
+          "y": 1069,
+          "w": 600,
+          "h": 411,
+          "u0": 0.307129,
+          "v0": 0.45762,
+          "u1": 0.453613,
+          "v1": 0.633562
+        },
+        "full": {
+          "x": 1864,
+          "y": 1069,
+          "w": 600,
+          "h": 411,
+          "u0": 0.455078,
+          "v0": 0.45762,
+          "u1": 0.601562,
+          "v1": 0.633562
+        },
+        "head_part": {
+          "x": 1762,
+          "y": 1886,
+          "w": 221,
+          "h": 233,
+          "u0": 0.430176,
+          "v0": 0.807363,
+          "u1": 0.484131,
+          "v1": 0.907106
+        },
+        "turret": {
+          "x": 2786,
+          "y": 2177,
+          "w": 200,
+          "h": 121,
+          "u0": 0.680176,
+          "v0": 0.931935,
+          "u1": 0.729004,
+          "v1": 0.983733
+        }
+      }
+    },
+    "crocodile": {
+      "id": "crocodile",
+      "parts": {
+        "body": "output/robots/crocodile/body.png",
+        "full": "output/robots/crocodile/full.png",
+        "head_part": "output/robots/crocodile/head_part.png",
+        "turret": "output/robots/crocodile/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/crocodile/body",
+        "full": "robots/crocodile/full",
+        "head_part": "robots/crocodile/head_part",
+        "turret": "robots/crocodile/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "crocodile",
+        "displayName": "Crocodile",
+        "koreanName": "악어",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/crocodile.png",
+        "fullSize": {
+          "w": 620,
+          "h": 338
+        },
+        "files": {
+          "full": "output/robots/crocodile/full.png",
+          "body": "output/robots/crocodile/body.png",
+          "turret": "output/robots/crocodile/turret.png",
+          "head_part": "output/robots/crocodile/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 620,
+              "h": 338
+            },
+            "pivotInFull": [
+              0.47,
+              0.6
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 204,
+              "y": 10,
+              "w": 294,
+              "h": 139
+            },
+            "pivotInFull": [
+              0.435,
+              0.23
+            ],
+            "pivotLocal": [
+              0.2235,
+              0.4873
+            ],
+            "muzzleLocal": [
+              0.9616,
+              0.1469
+            ],
+            "muzzleInFull": [
+              0.785,
+              0.09
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 394,
+              "y": 126,
+              "w": 216,
+              "h": 148
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.66,
+              0.54
+            ],
+            "pivotLocal": [
+              0.0704,
+              0.3819
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.47,
+            0.6
+          ],
+          "feetGroundY": 0.92,
+          "turretPivot": [
+            0.435,
+            0.23
+          ],
+          "muzzleTip": [
+            0.785,
+            0.09
+          ],
+          "headPivot": [
+            0.66,
+            0.54
+          ],
+          "jawPivot": [
+            0.72,
+            0.58
+          ],
+          "tailPivot": [
+            0.25,
+            0.6
+          ],
+          "eyePos": [
+            0.75,
+            0.465
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.3,
+                0.58
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.25,
+                0.66
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.55,
+                0.58
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.7,
+                0.64
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "dorsal_rail_cannon",
+          "recoilPx": 10,
+          "aimMinDeg": -16,
+          "aimMaxDeg": 66
+        },
+        "motionHints": {
+          "gaitType": "sinuous_belly_crawl",
+          "locomotionMode": "amphibious",
+          "strideCycleHz": 1.15,
+          "bodyBobPx": 3,
+          "bodyPitchDeg": 2.0,
+          "tailWaveDeg": 20.0,
+          "roarEvent": "croc_jaw_snap",
+          "roarJawDeg": 28,
+          "roarHeadTiltDeg": -6,
+          "roarDurationSec": 0.85,
+          "idleFidgets": [
+            "tail_sweep",
+            "jaw_click",
+            "eye_blink",
+            "low_breath"
+          ],
+          "specialTriggers": [
+            "bite_and_thrash_throw"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 1258,
+          "y": 1491,
+          "w": 620,
+          "h": 338,
+          "u0": 0.307129,
+          "v0": 0.638271,
+          "u1": 0.458496,
+          "v1": 0.782962
+        },
+        "full": {
+          "x": 1884,
+          "y": 1491,
+          "w": 620,
+          "h": 338,
+          "u0": 0.459961,
+          "v0": 0.638271,
+          "u1": 0.611328,
+          "v1": 0.782962
+        },
+        "head_part": {
+          "x": 6,
+          "y": 2177,
+          "w": 216,
+          "h": 148,
+          "u0": 0.001465,
+          "v0": 0.931935,
+          "u1": 0.054199,
+          "v1": 0.995291
+        },
+        "turret": {
+          "x": 578,
+          "y": 2177,
+          "w": 294,
+          "h": 139,
+          "u0": 0.141113,
+          "v0": 0.931935,
+          "u1": 0.212891,
+          "v1": 0.991438
+        }
+      }
+    },
+    "wolf": {
+      "id": "wolf",
+      "parts": {
+        "body": "output/robots/wolf/body.png",
+        "full": "output/robots/wolf/full.png",
+        "head_part": "output/robots/wolf/head_part.png",
+        "turret": "output/robots/wolf/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/wolf/body",
+        "full": "robots/wolf/full",
+        "head_part": "robots/wolf/head_part",
+        "turret": "robots/wolf/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "wolf",
+        "displayName": "Wolf",
+        "koreanName": "늑대",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/wolf.png",
+        "fullSize": {
+          "w": 600,
+          "h": 409
+        },
+        "files": {
+          "full": "output/robots/wolf/full.png",
+          "body": "output/robots/wolf/body.png",
+          "turret": "output/robots/wolf/turret.png",
+          "head_part": "output/robots/wolf/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 409
+            },
+            "pivotInFull": [
+              0.5,
+              0.52
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 184,
+              "y": 10,
+              "w": 275,
+              "h": 133
+            },
+            "pivotInFull": [
+              0.46,
+              0.25
+            ],
+            "pivotLocal": [
+              0.3345,
+              0.6936
+            ],
+            "muzzleLocal": [
+              0.9455,
+              0.1401
+            ],
+            "muzzleInFull": [
+              0.74,
+              0.07
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 405,
+              "y": 47,
+              "w": 185,
+              "h": 170
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.72,
+              0.32
+            ],
+            "pivotLocal": [
+              0.1459,
+              0.4934
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.5,
+            0.52
+          ],
+          "feetGroundY": 0.955,
+          "turretPivot": [
+            0.46,
+            0.25
+          ],
+          "muzzleTip": [
+            0.74,
+            0.07
+          ],
+          "muzzleTipNear": [
+            0.62,
+            0.055
+          ],
+          "headPivot": [
+            0.72,
+            0.32
+          ],
+          "jawPivot": [
+            0.84,
+            0.41
+          ],
+          "tailPivot": [
+            0.27,
+            0.38
+          ],
+          "eyePos": [
+            0.855,
+            0.295
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.33,
+                0.5
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.42,
+                0.58
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.61,
+                0.48
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.74,
+                0.58
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "twin_missile_pods",
+          "recoilPx": 8,
+          "aimMinDeg": -10,
+          "aimMaxDeg": 65
+        },
+        "motionHints": {
+          "gaitType": "brisk_canine_trot",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 1.65,
+          "bodyBobPx": 6,
+          "bodyPitchDeg": 3.5,
+          "tailWaveDeg": 18.0,
+          "roarEvent": "wolf_howl",
+          "roarJawDeg": 26,
+          "roarHeadTiltDeg": -22,
+          "roarDurationSec": 1.5,
+          "idleFidgets": [
+            "ear_perk",
+            "tail_bristle",
+            "head_tilt",
+            "breath_pant"
+          ],
+          "specialTriggers": [
+            "summon_pup_howl"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 2470,
+          "y": 1069,
+          "w": 600,
+          "h": 409,
+          "u0": 0.603027,
+          "v0": 0.45762,
+          "u1": 0.749512,
+          "v1": 0.632705
+        },
+        "full": {
+          "x": 3076,
+          "y": 1069,
+          "w": 600,
+          "h": 409,
+          "u0": 0.750977,
+          "v0": 0.45762,
+          "u1": 0.897461,
+          "v1": 0.632705
+        },
+        "head_part": {
+          "x": 2172,
+          "y": 1886,
+          "w": 185,
+          "h": 170,
+          "u0": 0.530273,
+          "v0": 0.807363,
+          "u1": 0.575439,
+          "v1": 0.880137
+        },
+        "turret": {
+          "x": 878,
+          "y": 2177,
+          "w": 275,
+          "h": 133,
+          "u0": 0.214355,
+          "v0": 0.931935,
+          "u1": 0.281494,
+          "v1": 0.98887
+        }
+      }
+    },
+    "wolf_pup": {
+      "id": "wolf_pup",
+      "parts": {
+        "body": "output/robots/wolf_pup/body.png",
+        "full": "output/robots/wolf_pup/full.png",
+        "head_part": "output/robots/wolf_pup/head_part.png",
+        "turret": "output/robots/wolf_pup/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/wolf_pup/body",
+        "full": "robots/wolf_pup/full",
+        "head_part": "robots/wolf_pup/head_part",
+        "turret": "robots/wolf_pup/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "wolf_pup",
+        "displayName": "WolfPup",
+        "koreanName": "새끼늑대",
+        "facing": "right",
+        "sourceMode": "derived_from_wolf",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/wolf_pup.png",
+        "fullSize": {
+          "w": 400,
+          "h": 267
+        },
+        "files": {
+          "full": "output/robots/wolf_pup/full.png",
+          "body": "output/robots/wolf_pup/body.png",
+          "turret": "output/robots/wolf_pup/turret.png",
+          "head_part": "output/robots/wolf_pup/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 400,
+              "h": 267
+            },
+            "pivotInFull": [
+              0.5,
+              0.52
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 145,
+              "y": 24,
+              "w": 71,
+              "h": 63
+            },
+            "pivotInFull": [
+              0.46,
+              0.25
+            ],
+            "pivotLocal": [
+              0.5493,
+              0.6786
+            ],
+            "muzzleLocal": [
+              0.2394,
+              0.1276
+            ],
+            "muzzleInFull": [
+              0.405,
+              0.12
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 253,
+              "y": 10,
+              "w": 137,
+              "h": 128
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.69,
+              0.26
+            ],
+            "pivotLocal": [
+              0.1679,
+              0.4642
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.5,
+            0.52
+          ],
+          "feetGroundY": 0.94,
+          "turretPivot": [
+            0.46,
+            0.25
+          ],
+          "muzzleTip": [
+            0.405,
+            0.12
+          ],
+          "headPivot": [
+            0.69,
+            0.26
+          ],
+          "jawPivot": [
+            0.84,
+            0.36
+          ],
+          "tailPivot": [
+            0.26,
+            0.38
+          ],
+          "eyePos": [
+            0.85,
+            0.245
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.33,
+                0.5
+              ]
+            },
+            {
+              "name": "hindFar",
+              "pos": [
+                0.42,
+                0.58
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.61,
+                0.48
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.74,
+                0.58
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "scout_beacon_pack",
+          "recoilPx": 3,
+          "aimMinDeg": 0,
+          "aimMaxDeg": 0
+        },
+        "motionHints": {
+          "gaitType": "bouncy_pup_trot",
+          "locomotionMode": "quadruped",
+          "strideCycleHz": 2.4,
+          "bodyBobPx": 7,
+          "bodyPitchDeg": 5.0,
+          "tailWaveDeg": 26.0,
+          "roarEvent": "wolf_pup_yip",
+          "roarJawDeg": 20,
+          "roarHeadTiltDeg": -16,
+          "roarDurationSec": 0.65,
+          "idleFidgets": [
+            "tail_wag",
+            "ear_perk",
+            "beacon_blink"
+          ],
+          "specialTriggers": [
+            "bite_detonate"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 362,
+          "y": 1886,
+          "w": 400,
+          "h": 267,
+          "u0": 0.088379,
+          "v0": 0.807363,
+          "u1": 0.186035,
+          "v1": 0.921661
+        },
+        "full": {
+          "x": 768,
+          "y": 1886,
+          "w": 400,
+          "h": 267,
+          "u0": 0.1875,
+          "v0": 0.807363,
+          "u1": 0.285156,
+          "v1": 0.921661
+        },
+        "head_part": {
+          "x": 1869,
+          "y": 2177,
+          "w": 137,
+          "h": 128,
+          "u0": 0.456299,
+          "v0": 0.931935,
+          "u1": 0.489746,
+          "v1": 0.986729
+        },
+        "turret": {
+          "x": 3653,
+          "y": 2177,
+          "w": 71,
+          "h": 63,
+          "u0": 0.891846,
+          "v0": 0.931935,
+          "u1": 0.90918,
+          "v1": 0.958904
+        }
+      }
+    },
+    "mole": {
+      "id": "mole",
+      "parts": {
+        "body": "output/robots/mole/body.png",
+        "full": "output/robots/mole/full.png",
+        "head_part": "output/robots/mole/head_part.png",
+        "turret": "output/robots/mole/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/mole/body",
+        "full": "robots/mole/full",
+        "head_part": "robots/mole/head_part",
+        "turret": "robots/mole/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "mole",
+        "displayName": "Mole",
+        "koreanName": "두더지",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/mole.png",
+        "fullSize": {
+          "w": 541,
+          "h": 424
+        },
+        "files": {
+          "full": "output/robots/mole/full.png",
+          "body": "output/robots/mole/body.png",
+          "turret": "output/robots/mole/turret.png",
+          "head_part": "output/robots/mole/head_part.png",
+          "dirt_mound": "output/robots/dirt_mound/full.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 541,
+              "h": 424
+            },
+            "pivotInFull": [
+              0.45,
+              0.56
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 49,
+              "y": 10,
+              "w": 221,
+              "h": 168
+            },
+            "pivotInFull": [
+              0.195,
+              0.31
+            ],
+            "pivotLocal": [
+              0.2556,
+              0.7229
+            ],
+            "muzzleLocal": [
+              0.9166,
+              0.155
+            ],
+            "muzzleInFull": [
+              0.465,
+              0.085
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 273,
+              "y": 124,
+              "w": 191,
+              "h": 156
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.55,
+              0.48
+            ],
+            "pivotLocal": [
+              0.1285,
+              0.5097
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.45,
+            0.56
+          ],
+          "feetGroundY": 0.94,
+          "turretPivot": [
+            0.195,
+            0.31
+          ],
+          "muzzleTip": [
+            0.465,
+            0.085
+          ],
+          "headPivot": [
+            0.55,
+            0.48
+          ],
+          "jawPivot": [
+            0.73,
+            0.53
+          ],
+          "tailPivot": [
+            0.06,
+            0.65
+          ],
+          "eyePos": [
+            0.635,
+            0.425
+          ],
+          "nosePos": [
+            0.805,
+            0.495
+          ],
+          "clawPivots": [
+            {
+              "name": "nearClaw",
+              "pos": [
+                0.32,
+                0.64
+              ]
+            },
+            {
+              "name": "farClaw",
+              "pos": [
+                0.76,
+                0.62
+              ]
+            }
+          ],
+          "legPivots": [
+            {
+              "name": "hindNear",
+              "pos": [
+                0.11,
+                0.68
+              ]
+            },
+            {
+              "name": "frontNear",
+              "pos": [
+                0.32,
+                0.64
+              ]
+            },
+            {
+              "name": "frontFar",
+              "pos": [
+                0.76,
+                0.62
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "dorsal_stubby_cannon",
+          "recoilPx": 10,
+          "aimMinDeg": -8,
+          "aimMaxDeg": 72
+        },
+        "motionHints": {
+          "gaitType": "scrabble_dig",
+          "locomotionMode": "burrower",
+          "strideCycleHz": 1.85,
+          "bodyBobPx": 5,
+          "bodyPitchDeg": 4.0,
+          "clawDigDeg": 24.0,
+          "roarEvent": "mole_sniff_pant",
+          "roarJawDeg": 6,
+          "roarHeadTiltDeg": -10,
+          "roarDurationSec": 0.8,
+          "idleFidgets": [
+            "nose_twitch",
+            "claw_scrape",
+            "dirt_rumble"
+          ],
+          "specialTriggers": [
+            "burrow_submerge",
+            "surface_pop_out",
+            "suffocation_pant"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 2510,
+          "y": 632,
+          "w": 541,
+          "h": 424,
+          "u0": 0.612793,
+          "v0": 0.270548,
+          "u1": 0.744873,
+          "v1": 0.452055
+        },
+        "full": {
+          "x": 3057,
+          "y": 632,
+          "w": 541,
+          "h": 424,
+          "u0": 0.746338,
+          "v0": 0.270548,
+          "u1": 0.878418,
+          "v1": 0.452055
+        },
+        "head_part": {
+          "x": 3633,
+          "y": 1886,
+          "w": 191,
+          "h": 156,
+          "u0": 0.886963,
+          "v0": 0.807363,
+          "u1": 0.933594,
+          "v1": 0.874144
+        },
+        "turret": {
+          "x": 2363,
+          "y": 1886,
+          "w": 221,
+          "h": 168,
+          "u0": 0.576904,
+          "v0": 0.807363,
+          "u1": 0.630859,
+          "v1": 0.879281
+        }
+      }
+    },
+    "shark": {
+      "id": "shark",
+      "parts": {
+        "body": "output/robots/shark/body.png",
+        "full": "output/robots/shark/full.png",
+        "head_part": "output/robots/shark/head_part.png",
+        "turret": "output/robots/shark/turret.png"
+      },
+      "atlas_keys": {
+        "body": "robots/shark/body",
+        "full": "robots/shark/full",
+        "head_part": "robots/shark/head_part",
+        "turret": "robots/shark/turret"
+      },
+      "source": "highres",
+      "rig": {
+        "id": "shark",
+        "displayName": "Shark",
+        "koreanName": "상어",
+        "facing": "right",
+        "sourceMode": "reference_enhanced",
+        "upgradeDropInPath": "AssetPipeline/raw_highres/shark.png",
+        "fullSize": {
+          "w": 600,
+          "h": 311
+        },
+        "files": {
+          "full": "output/robots/shark/full.png",
+          "body": "output/robots/shark/body.png",
+          "turret": "output/robots/shark/turret.png",
+          "head_part": "output/robots/shark/head_part.png"
+        },
+        "parts": {
+          "body": {
+            "cropRect": {
+              "x": 0,
+              "y": 0,
+              "w": 600,
+              "h": 311
+            },
+            "pivotInFull": [
+              0.52,
+              0.56
+            ],
+            "turretCutApplied": true
+          },
+          "turret": {
+            "cropRect": {
+              "x": 309,
+              "y": 10,
+              "w": 243,
+              "h": 97
+            },
+            "pivotInFull": [
+              0.615,
+              0.22
+            ],
+            "pivotLocal": [
+              0.2469,
+              0.6023
+            ],
+            "muzzleLocal": [
+              0.963,
+              0.1694
+            ],
+            "muzzleInFull": [
+              0.905,
+              0.085
+            ]
+          },
+          "head_part": {
+            "cropRect": {
+              "x": 411,
+              "y": 103,
+              "w": 179,
+              "h": 125
+            },
+            "mode": "overlay_crop",
+            "pivotInFull": [
+              0.71,
+              0.5
+            ],
+            "pivotLocal": [
+              0.0838,
+              0.42
+            ]
+          }
+        },
+        "pivots": {
+          "bodyCenter": [
+            0.52,
+            0.56
+          ],
+          "feetGroundY": 0.92,
+          "turretPivot": [
+            0.615,
+            0.22
+          ],
+          "muzzleTip": [
+            0.905,
+            0.085
+          ],
+          "headPivot": [
+            0.71,
+            0.5
+          ],
+          "jawPivot": [
+            0.76,
+            0.6
+          ],
+          "tailPivot": [
+            0.19,
+            0.51
+          ],
+          "eyePos": [
+            0.835,
+            0.515
+          ],
+          "finPivots": [
+            {
+              "name": "dorsal",
+              "pos": [
+                0.49,
+                0.34
+              ]
+            },
+            {
+              "name": "pectoralNear",
+              "pos": [
+                0.58,
+                0.64
+              ]
+            },
+            {
+              "name": "pectoralFar",
+              "pos": [
+                0.7,
+                0.72
+              ]
+            }
+          ]
+        },
+        "weaponMount": {
+          "turretType": "dorsal_harpoon_cannon",
+          "recoilPx": 10,
+          "aimMinDeg": -16,
+          "aimMaxDeg": 66
+        },
+        "motionHints": {
+          "gaitType": "lateral_s_wave_swim",
+          "locomotionMode": "aquatic",
+          "strideCycleHz": 1.45,
+          "bodyBobPx": 6,
+          "bodyPitchDeg": 5.0,
+          "tailWaveDeg": 22.0,
+          "finFlexDeg": 12.0,
+          "roarEvent": "shark_jaw_snap",
+          "roarJawDeg": 26,
+          "roarHeadTiltDeg": -5,
+          "roarDurationSec": 0.85,
+          "idleFidgets": [
+            "gill_pulse",
+            "pectoral_glide",
+            "tail_cruise",
+            "jaw_flash"
+          ],
+          "specialTriggers": [
+            "breach_leap_arc",
+            "bloodless_bleed_alert"
+          ]
+        }
+      },
+      "atlasFrames": {
+        "body": {
+          "x": 2510,
+          "y": 1491,
+          "w": 600,
+          "h": 311,
+          "u0": 0.612793,
+          "v0": 0.638271,
+          "u1": 0.759277,
+          "v1": 0.771404
+        },
+        "full": {
+          "x": 3116,
+          "y": 1491,
+          "w": 600,
+          "h": 311,
+          "u0": 0.760742,
+          "v0": 0.638271,
+          "u1": 0.907227,
+          "v1": 0.771404
+        },
+        "head_part": {
+          "x": 2296,
+          "y": 2177,
+          "w": 179,
+          "h": 125,
+          "u0": 0.560547,
+          "v0": 0.931935,
+          "u1": 0.604248,
+          "v1": 0.985445
+        },
+        "turret": {
+          "x": 3179,
+          "y": 2177,
+          "w": 243,
+          "h": 97,
+          "u0": 0.776123,
+          "v0": 0.931935,
+          "u1": 0.835449,
+          "v1": 0.973459
+        }
+      }
+    },
+    "dirt_mound": {
+      "id": "dirt_mound",
+      "parts": {
+        "full": "output/robots/dirt_mound/full.png"
+      },
+      "atlas_keys": {
+        "full": "robots/dirt_mound/full"
+      },
+      "source": "highres",
+      "atlasFrames": {
+        "full": {
+          "x": 2590,
+          "y": 1886,
+          "w": 536,
+          "h": 167,
+          "u0": 0.632324,
+          "v0": 0.807363,
+          "u1": 0.763184,
+          "v1": 0.878853
+        }
+      }
+    }
+  },
+  "hud": {
+    "action_slot_frame": "hud/action_slot_frame",
+    "action_slot_frame_active": "hud/action_slot_frame_active",
+    "action_slot_frame_cooldown": "hud/action_slot_frame_cooldown",
+    "gear_dpad_arrows": "hud/gear_dpad_arrows",
+    "gear_dpad_assembled": "hud/gear_dpad_assembled",
+    "gear_dpad_center_btn": "hud/gear_dpad_center_btn",
+    "gear_dpad_ring": "hud/gear_dpad_ring",
+    "hud_bar_backdrop": "hud/hud_bar_backdrop",
+    "orb_backplate": "hud/orb_backplate",
+    "orb_bleed_rim_alert": "hud/orb_bleed_rim_alert",
+    "orb_divider_brass": "hud/orb_divider_brass",
+    "orb_glass_overlay": "hud/orb_glass_overlay",
+    "orb_housing_rim": "hud/orb_housing_rim",
+    "orb_liquid_fuel_mask": "hud/orb_liquid_fuel_mask",
+    "orb_liquid_hp_mask": "hud/orb_liquid_hp_mask",
+    "panel_9patch": "hud/panel_9patch",
+    "power_gauge_fill": "hud/power_gauge_fill",
+    "power_gauge_frame": "hud/power_gauge_frame",
+    "power_gauge_needle": "hud/power_gauge_needle",
+    "power_gauge_prev_marker": "hud/power_gauge_prev_marker",
+    "turn_bar_frame": "hud/turn_bar_frame",
+    "wind_gauge_frame": "hud/wind_gauge_frame"
+  },
+  "icons": {
+    "icon_basic_cannon": "hud/icons/icon_basic_cannon",
+    "icon_bleed_alert": "hud/icons/icon_bleed_alert",
+    "icon_bleed_warning_tri": "hud/icons/icon_bleed_warning_tri",
+    "icon_double_fire": "hud/icons/icon_double_fire",
+    "icon_leak_wave": "hud/icons/icon_leak_wave",
+    "icon_mode_bite": "hud/icons/icon_mode_bite",
+    "icon_mode_burrow": "hud/icons/icon_mode_burrow",
+    "icon_mode_defense": "hud/icons/icon_mode_defense",
+    "icon_mode_flight": "hud/icons/icon_mode_flight",
+    "icon_mode_jump": "hud/icons/icon_mode_jump",
+    "icon_mode_stealth": "hud/icons/icon_mode_stealth",
+    "icon_power_up": "hud/icons/icon_power_up",
+    "icon_repair_kit": "hud/icons/icon_repair_kit",
+    "icon_shield": "hud/icons/icon_shield",
+    "icon_special_shot": "hud/icons/icon_special_shot",
+    "icon_surface_warning": "hud/icons/icon_surface_warning",
+    "icon_teleport": "hud/icons/icon_teleport",
+    "icon_ultimate": "hud/icons/icon_ultimate",
+    "icon_water_bomb": "hud/icons/icon_water_bomb",
+    "icon_wind_shift": "hud/icons/icon_wind_shift"
+  },
+  "weather": {
+    "weather_clear": "hud/weather/weather_clear",
+    "weather_gust": "hud/weather/weather_gust",
+    "weather_high_tide": "hud/weather/weather_high_tide",
+    "weather_low_tide": "hud/weather/weather_low_tide",
+    "weather_rain": "hud/weather/weather_rain"
+  },
+  "props": {
+    "boulder": "props/boulder",
+    "bush": "props/bush",
+    "tree": "props/tree"
+  },
+  "dualChamberOrb": {
+    "canvas_size": [
+      320,
+      320
+    ],
+    "center": [
+      160,
+      160
+    ],
+    "outer_bezel_radius": 144,
+    "inner_glass_radius": 122,
+    "divider_width_px": 14,
+    "left_chamber": {
+      "label": "HP",
+      "side": "left",
+      "mask": "output/hud/orb_liquid_hp_mask.png",
+      "default_color_top": "#F46854",
+      "default_color_bottom": "#B81D18",
+      "bleed_alert_overlay": "output/hud/orb_bleed_rim_alert.png",
+      "has_visual_blood": false
+    },
+    "right_chamber": {
+      "label": "FUEL",
+      "side": "right",
+      "mask": "output/hud/orb_liquid_fuel_mask.png",
+      "default_color_top": "#4CE0D2",
+      "default_color_bottom": "#157A8C"
+    }
+  },
+  "powerGauge": {
+    "canvas_size": [
+      680,
+      160
+    ],
+    "arc_center": [
+      340,
+      620
+    ],
+    "arc_outer_r": 565,
+    "arc_inner_r": 518,
+    "arc_half_angle_deg": 28.0,
+    "ticks": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "labels": [
+      "0%",
+      "50%",
+      "100%"
+    ]
+  },
+  "frames": {
+    "robots": {
+      "robots/giraffe/body": {
+        "x": 6,
+        "y": 6,
+        "w": 583,
+        "h": 620,
+        "u0": 0.001465,
+        "v0": 0.002568,
+        "u1": 0.143799,
+        "v1": 0.267979
+      },
+      "robots/giraffe/full": {
+        "x": 595,
+        "y": 6,
+        "w": 583,
+        "h": 620,
+        "u0": 0.145264,
+        "v0": 0.002568,
+        "u1": 0.287598,
+        "v1": 0.267979
+      },
+      "robots/turtle/body": {
+        "x": 1184,
+        "y": 6,
+        "w": 620,
+        "h": 474,
+        "u0": 0.289062,
+        "v0": 0.002568,
+        "u1": 0.44043,
+        "v1": 0.205479
+      },
+      "robots/turtle/full": {
+        "x": 1810,
+        "y": 6,
+        "w": 620,
+        "h": 474,
+        "u0": 0.441895,
+        "v0": 0.002568,
+        "u1": 0.593262,
+        "v1": 0.205479
+      },
+      "robots/lion/body": {
+        "x": 2436,
+        "y": 6,
+        "w": 620,
+        "h": 447,
+        "u0": 0.594727,
+        "v0": 0.002568,
+        "u1": 0.746094,
+        "v1": 0.193921
+      },
+      "robots/lion/full": {
+        "x": 3062,
+        "y": 6,
+        "w": 620,
+        "h": 447,
+        "u0": 0.747559,
+        "v0": 0.002568,
+        "u1": 0.898926,
+        "v1": 0.193921
+      },
+      "robots/elephant/body": {
+        "x": 6,
+        "y": 632,
+        "w": 620,
+        "h": 431,
+        "u0": 0.001465,
+        "v0": 0.270548,
+        "u1": 0.152832,
+        "v1": 0.455051
+      },
+      "robots/elephant/full": {
+        "x": 632,
+        "y": 632,
+        "w": 620,
+        "h": 431,
+        "u0": 0.154297,
+        "v0": 0.270548,
+        "u1": 0.305664,
+        "v1": 0.455051
+      },
+      "robots/eagle/body": {
+        "x": 1258,
+        "y": 632,
+        "w": 620,
+        "h": 429,
+        "u0": 0.307129,
+        "v0": 0.270548,
+        "u1": 0.458496,
+        "v1": 0.454195
+      },
+      "robots/eagle/full": {
+        "x": 1884,
+        "y": 632,
+        "w": 620,
+        "h": 429,
+        "u0": 0.459961,
+        "v0": 0.270548,
+        "u1": 0.611328,
+        "v1": 0.454195
+      },
+      "robots/mole/body": {
+        "x": 2510,
+        "y": 632,
+        "w": 541,
+        "h": 424,
+        "u0": 0.612793,
+        "v0": 0.270548,
+        "u1": 0.744873,
+        "v1": 0.452055
+      },
+      "robots/mole/full": {
+        "x": 3057,
+        "y": 632,
+        "w": 541,
+        "h": 424,
+        "u0": 0.746338,
+        "v0": 0.270548,
+        "u1": 0.878418,
+        "v1": 0.452055
+      },
+      "robots/chameleon/body": {
+        "x": 6,
+        "y": 1069,
+        "w": 620,
+        "h": 416,
+        "u0": 0.001465,
+        "v0": 0.45762,
+        "u1": 0.152832,
+        "v1": 0.635702
+      },
+      "robots/chameleon/full": {
+        "x": 632,
+        "y": 1069,
+        "w": 620,
+        "h": 416,
+        "u0": 0.154297,
+        "v0": 0.45762,
+        "u1": 0.305664,
+        "v1": 0.635702
+      },
+      "robots/rhinoceros/body": {
+        "x": 1258,
+        "y": 1069,
+        "w": 600,
+        "h": 411,
+        "u0": 0.307129,
+        "v0": 0.45762,
+        "u1": 0.453613,
+        "v1": 0.633562
+      },
+      "robots/rhinoceros/full": {
+        "x": 1864,
+        "y": 1069,
+        "w": 600,
+        "h": 411,
+        "u0": 0.455078,
+        "v0": 0.45762,
+        "u1": 0.601562,
+        "v1": 0.633562
+      },
+      "robots/wolf/body": {
+        "x": 2470,
+        "y": 1069,
+        "w": 600,
+        "h": 409,
+        "u0": 0.603027,
+        "v0": 0.45762,
+        "u1": 0.749512,
+        "v1": 0.632705
+      },
+      "robots/wolf/full": {
+        "x": 3076,
+        "y": 1069,
+        "w": 600,
+        "h": 409,
+        "u0": 0.750977,
+        "v0": 0.45762,
+        "u1": 0.897461,
+        "v1": 0.632705
+      },
+      "robots/leopard/body": {
+        "x": 6,
+        "y": 1491,
+        "w": 620,
+        "h": 389,
+        "u0": 0.001465,
+        "v0": 0.638271,
+        "u1": 0.152832,
+        "v1": 0.804795
+      },
+      "robots/leopard/full": {
+        "x": 632,
+        "y": 1491,
+        "w": 620,
+        "h": 389,
+        "u0": 0.154297,
+        "v0": 0.638271,
+        "u1": 0.305664,
+        "v1": 0.804795
+      },
+      "robots/crocodile/body": {
+        "x": 1258,
+        "y": 1491,
+        "w": 620,
+        "h": 338,
+        "u0": 0.307129,
+        "v0": 0.638271,
+        "u1": 0.458496,
+        "v1": 0.782962
+      },
+      "robots/crocodile/full": {
+        "x": 1884,
+        "y": 1491,
+        "w": 620,
+        "h": 338,
+        "u0": 0.459961,
+        "v0": 0.638271,
+        "u1": 0.611328,
+        "v1": 0.782962
+      },
+      "robots/shark/body": {
+        "x": 2510,
+        "y": 1491,
+        "w": 600,
+        "h": 311,
+        "u0": 0.612793,
+        "v0": 0.638271,
+        "u1": 0.759277,
+        "v1": 0.771404
+      },
+      "robots/shark/full": {
+        "x": 3116,
+        "y": 1491,
+        "w": 600,
+        "h": 311,
+        "u0": 0.760742,
+        "v0": 0.638271,
+        "u1": 0.907227,
+        "v1": 0.771404
+      },
+      "robots/elephant/head_part": {
+        "x": 6,
+        "y": 1886,
+        "w": 350,
+        "h": 285,
+        "u0": 0.001465,
+        "v0": 0.807363,
+        "u1": 0.086914,
+        "v1": 0.929366
+      },
+      "robots/wolf_pup/body": {
+        "x": 362,
+        "y": 1886,
+        "w": 400,
+        "h": 267,
+        "u0": 0.088379,
+        "v0": 0.807363,
+        "u1": 0.186035,
+        "v1": 0.921661
+      },
+      "robots/wolf_pup/full": {
+        "x": 768,
+        "y": 1886,
+        "w": 400,
+        "h": 267,
+        "u0": 0.1875,
+        "v0": 0.807363,
+        "u1": 0.285156,
+        "v1": 0.921661
+      },
+      "robots/lion/head_part": {
+        "x": 1174,
+        "y": 1886,
+        "w": 251,
+        "h": 255,
+        "u0": 0.286621,
+        "v0": 0.807363,
+        "u1": 0.3479,
+        "v1": 0.916524
+      },
+      "robots/giraffe/turret": {
+        "x": 1431,
+        "y": 1886,
+        "w": 325,
+        "h": 233,
+        "u0": 0.349365,
+        "v0": 0.807363,
+        "u1": 0.428711,
+        "v1": 0.907106
+      },
+      "robots/rhinoceros/head_part": {
+        "x": 1762,
+        "y": 1886,
+        "w": 221,
+        "h": 233,
+        "u0": 0.430176,
+        "v0": 0.807363,
+        "u1": 0.484131,
+        "v1": 0.907106
+      },
+      "robots/chameleon/head_part": {
+        "x": 1989,
+        "y": 1886,
+        "w": 177,
+        "h": 197,
+        "u0": 0.485596,
+        "v0": 0.807363,
+        "u1": 0.528809,
+        "v1": 0.891695
+      },
+      "robots/wolf/head_part": {
+        "x": 2172,
+        "y": 1886,
+        "w": 185,
+        "h": 170,
+        "u0": 0.530273,
+        "v0": 0.807363,
+        "u1": 0.575439,
+        "v1": 0.880137
+      },
+      "robots/mole/turret": {
+        "x": 2363,
+        "y": 1886,
+        "w": 221,
+        "h": 168,
+        "u0": 0.576904,
+        "v0": 0.807363,
+        "u1": 0.630859,
+        "v1": 0.879281
+      },
+      "robots/dirt_mound/full": {
+        "x": 2590,
+        "y": 1886,
+        "w": 536,
+        "h": 167,
+        "u0": 0.632324,
+        "v0": 0.807363,
+        "u1": 0.763184,
+        "v1": 0.878853
+      },
+      "robots/giraffe/head_part": {
+        "x": 3132,
+        "y": 1886,
+        "w": 163,
+        "h": 165,
+        "u0": 0.764648,
+        "v0": 0.807363,
+        "u1": 0.804443,
+        "v1": 0.877997
+      },
+      "robots/lion/turret": {
+        "x": 3301,
+        "y": 1886,
+        "w": 326,
+        "h": 161,
+        "u0": 0.805908,
+        "v0": 0.807363,
+        "u1": 0.885498,
+        "v1": 0.876284
+      },
+      "robots/mole/head_part": {
+        "x": 3633,
+        "y": 1886,
+        "w": 191,
+        "h": 156,
+        "u0": 0.886963,
+        "v0": 0.807363,
+        "u1": 0.933594,
+        "v1": 0.874144
+      },
+      "robots/crocodile/head_part": {
+        "x": 6,
+        "y": 2177,
+        "w": 216,
+        "h": 148,
+        "u0": 0.001465,
+        "v0": 0.931935,
+        "u1": 0.054199,
+        "v1": 0.995291
+      },
+      "robots/turtle/head_part": {
+        "x": 228,
+        "y": 2177,
+        "w": 192,
+        "h": 144,
+        "u0": 0.055664,
+        "v0": 0.931935,
+        "u1": 0.102539,
+        "v1": 0.993579
+      },
+      "robots/leopard/head_part": {
+        "x": 426,
+        "y": 2177,
+        "w": 146,
+        "h": 142,
+        "u0": 0.104004,
+        "v0": 0.931935,
+        "u1": 0.139648,
+        "v1": 0.992723
+      },
+      "robots/crocodile/turret": {
+        "x": 578,
+        "y": 2177,
+        "w": 294,
+        "h": 139,
+        "u0": 0.141113,
+        "v0": 0.931935,
+        "u1": 0.212891,
+        "v1": 0.991438
+      },
+      "robots/wolf/turret": {
+        "x": 878,
+        "y": 2177,
+        "w": 275,
+        "h": 133,
+        "u0": 0.214355,
+        "v0": 0.931935,
+        "u1": 0.281494,
+        "v1": 0.98887
+      },
+      "robots/turtle/turret": {
+        "x": 1159,
+        "y": 2177,
+        "w": 370,
+        "h": 131,
+        "u0": 0.282959,
+        "v0": 0.931935,
+        "u1": 0.373291,
+        "v1": 0.988014
+      },
+      "robots/chameleon/turret": {
+        "x": 1535,
+        "y": 2177,
+        "w": 328,
+        "h": 131,
+        "u0": 0.374756,
+        "v0": 0.931935,
+        "u1": 0.454834,
+        "v1": 0.988014
+      },
+      "robots/wolf_pup/head_part": {
+        "x": 1869,
+        "y": 2177,
+        "w": 137,
+        "h": 128,
+        "u0": 0.456299,
+        "v0": 0.931935,
+        "u1": 0.489746,
+        "v1": 0.986729
+      },
+      "robots/elephant/turret": {
+        "x": 2012,
+        "y": 2177,
+        "w": 278,
+        "h": 125,
+        "u0": 0.491211,
+        "v0": 0.931935,
+        "u1": 0.559082,
+        "v1": 0.985445
+      },
+      "robots/shark/head_part": {
+        "x": 2296,
+        "y": 2177,
+        "w": 179,
+        "h": 125,
+        "u0": 0.560547,
+        "v0": 0.931935,
+        "u1": 0.604248,
+        "v1": 0.985445
+      },
+      "robots/leopard/turret": {
+        "x": 2481,
+        "y": 2177,
+        "w": 299,
+        "h": 122,
+        "u0": 0.605713,
+        "v0": 0.931935,
+        "u1": 0.678711,
+        "v1": 0.984161
+      },
+      "robots/rhinoceros/turret": {
+        "x": 2786,
+        "y": 2177,
+        "w": 200,
+        "h": 121,
+        "u0": 0.680176,
+        "v0": 0.931935,
+        "u1": 0.729004,
+        "v1": 0.983733
+      },
+      "robots/eagle/head_part": {
+        "x": 2992,
+        "y": 2177,
+        "w": 181,
+        "h": 116,
+        "u0": 0.730469,
+        "v0": 0.931935,
+        "u1": 0.774658,
+        "v1": 0.981592
+      },
+      "robots/shark/turret": {
+        "x": 3179,
+        "y": 2177,
+        "w": 243,
+        "h": 97,
+        "u0": 0.776123,
+        "v0": 0.931935,
+        "u1": 0.835449,
+        "v1": 0.973459
+      },
+      "robots/eagle/turret": {
+        "x": 3428,
+        "y": 2177,
+        "w": 219,
+        "h": 80,
+        "u0": 0.836914,
+        "v0": 0.931935,
+        "u1": 0.890381,
+        "v1": 0.966182
+      },
+      "robots/wolf_pup/turret": {
+        "x": 3653,
+        "y": 2177,
+        "w": 71,
+        "h": 63,
+        "u0": 0.891846,
+        "v0": 0.931935,
+        "u1": 0.90918,
+        "v1": 0.958904
+      }
+    },
+    "hudProps": {
+      "props/boulder": {
+        "x": 4,
+        "y": 4,
+        "w": 384,
+        "h": 384,
+        "u0": 0.001953,
+        "v0": 0.001953,
+        "u1": 0.189453,
+        "v1": 0.189453
+      },
+      "props/bush": {
+        "x": 392,
+        "y": 4,
+        "w": 384,
+        "h": 384,
+        "u0": 0.191406,
+        "v0": 0.001953,
+        "u1": 0.378906,
+        "v1": 0.189453
+      },
+      "props/tree": {
+        "x": 780,
+        "y": 4,
+        "w": 384,
+        "h": 384,
+        "u0": 0.380859,
+        "v0": 0.001953,
+        "u1": 0.568359,
+        "v1": 0.189453
+      },
+      "hud/gear_dpad_arrows": {
+        "x": 1168,
+        "y": 4,
+        "w": 320,
+        "h": 320,
+        "u0": 0.570312,
+        "v0": 0.001953,
+        "u1": 0.726562,
+        "v1": 0.158203
+      },
+      "hud/gear_dpad_assembled": {
+        "x": 1492,
+        "y": 4,
+        "w": 320,
+        "h": 320,
+        "u0": 0.728516,
+        "v0": 0.001953,
+        "u1": 0.884766,
+        "v1": 0.158203
+      },
+      "hud/gear_dpad_ring": {
+        "x": 4,
+        "y": 392,
+        "w": 320,
+        "h": 320,
+        "u0": 0.001953,
+        "v0": 0.191406,
+        "u1": 0.158203,
+        "v1": 0.347656
+      },
+      "hud/orb_backplate": {
+        "x": 328,
+        "y": 392,
+        "w": 320,
+        "h": 320,
+        "u0": 0.160156,
+        "v0": 0.191406,
+        "u1": 0.316406,
+        "v1": 0.347656
+      },
+      "hud/orb_bleed_rim_alert": {
+        "x": 652,
+        "y": 392,
+        "w": 320,
+        "h": 320,
+        "u0": 0.318359,
+        "v0": 0.191406,
+        "u1": 0.474609,
+        "v1": 0.347656
+      },
+      "hud/orb_divider_brass": {
+        "x": 976,
+        "y": 392,
+        "w": 320,
+        "h": 320,
+        "u0": 0.476562,
+        "v0": 0.191406,
+        "u1": 0.632812,
+        "v1": 0.347656
+      },
+      "hud/orb_glass_overlay": {
+        "x": 1300,
+        "y": 392,
+        "w": 320,
+        "h": 320,
+        "u0": 0.634766,
+        "v0": 0.191406,
+        "u1": 0.791016,
+        "v1": 0.347656
+      },
+      "hud/orb_housing_rim": {
+        "x": 1624,
+        "y": 392,
+        "w": 320,
+        "h": 320,
+        "u0": 0.792969,
+        "v0": 0.191406,
+        "u1": 0.949219,
+        "v1": 0.347656
+      },
+      "hud/orb_liquid_fuel_mask": {
+        "x": 4,
+        "y": 716,
+        "w": 320,
+        "h": 320,
+        "u0": 0.001953,
+        "v0": 0.349609,
+        "u1": 0.158203,
+        "v1": 0.505859
+      },
+      "hud/orb_liquid_hp_mask": {
+        "x": 328,
+        "y": 716,
+        "w": 320,
+        "h": 320,
+        "u0": 0.160156,
+        "v0": 0.349609,
+        "u1": 0.316406,
+        "v1": 0.505859
+      },
+      "hud/hud_bar_backdrop": {
+        "x": 652,
+        "y": 716,
+        "w": 1024,
+        "h": 220,
+        "u0": 0.318359,
+        "v0": 0.349609,
+        "u1": 0.818359,
+        "v1": 0.457031
+      },
+      "hud/power_gauge_fill": {
+        "x": 4,
+        "y": 1040,
+        "w": 680,
+        "h": 160,
+        "u0": 0.001953,
+        "v0": 0.507812,
+        "u1": 0.333984,
+        "v1": 0.585938
+      },
+      "hud/power_gauge_frame": {
+        "x": 688,
+        "y": 1040,
+        "w": 680,
+        "h": 160,
+        "u0": 0.335938,
+        "v0": 0.507812,
+        "u1": 0.667969,
+        "v1": 0.585938
+      },
+      "hud/action_slot_frame": {
+        "x": 1372,
+        "y": 1040,
+        "w": 128,
+        "h": 128,
+        "u0": 0.669922,
+        "v0": 0.507812,
+        "u1": 0.732422,
+        "v1": 0.570312
+      },
+      "hud/action_slot_frame_active": {
+        "x": 1504,
+        "y": 1040,
+        "w": 128,
+        "h": 128,
+        "u0": 0.734375,
+        "v0": 0.507812,
+        "u1": 0.796875,
+        "v1": 0.570312
+      },
+      "hud/action_slot_frame_cooldown": {
+        "x": 1636,
+        "y": 1040,
+        "w": 128,
+        "h": 128,
+        "u0": 0.798828,
+        "v0": 0.507812,
+        "u1": 0.861328,
+        "v1": 0.570312
+      },
+      "hud/gear_dpad_center_btn": {
+        "x": 1768,
+        "y": 1040,
+        "w": 128,
+        "h": 128,
+        "u0": 0.863281,
+        "v0": 0.507812,
+        "u1": 0.925781,
+        "v1": 0.570312
+      },
+      "hud/icons/icon_basic_cannon": {
+        "x": 1900,
+        "y": 1040,
+        "w": 128,
+        "h": 128,
+        "u0": 0.927734,
+        "v0": 0.507812,
+        "u1": 0.990234,
+        "v1": 0.570312
+      },
+      "hud/icons/icon_bleed_alert": {
+        "x": 4,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.001953,
+        "v0": 0.587891,
+        "u1": 0.064453,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_bleed_warning_tri": {
+        "x": 136,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.066406,
+        "v0": 0.587891,
+        "u1": 0.128906,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_double_fire": {
+        "x": 268,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.130859,
+        "v0": 0.587891,
+        "u1": 0.193359,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_leak_wave": {
+        "x": 400,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.195312,
+        "v0": 0.587891,
+        "u1": 0.257812,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_mode_bite": {
+        "x": 532,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.259766,
+        "v0": 0.587891,
+        "u1": 0.322266,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_mode_burrow": {
+        "x": 664,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.324219,
+        "v0": 0.587891,
+        "u1": 0.386719,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_mode_defense": {
+        "x": 796,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.388672,
+        "v0": 0.587891,
+        "u1": 0.451172,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_mode_flight": {
+        "x": 928,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.453125,
+        "v0": 0.587891,
+        "u1": 0.515625,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_mode_jump": {
+        "x": 1060,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.517578,
+        "v0": 0.587891,
+        "u1": 0.580078,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_mode_stealth": {
+        "x": 1192,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.582031,
+        "v0": 0.587891,
+        "u1": 0.644531,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_power_up": {
+        "x": 1324,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.646484,
+        "v0": 0.587891,
+        "u1": 0.708984,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_repair_kit": {
+        "x": 1456,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.710938,
+        "v0": 0.587891,
+        "u1": 0.773438,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_shield": {
+        "x": 1588,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.775391,
+        "v0": 0.587891,
+        "u1": 0.837891,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_special_shot": {
+        "x": 1720,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.839844,
+        "v0": 0.587891,
+        "u1": 0.902344,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_surface_warning": {
+        "x": 1852,
+        "y": 1204,
+        "w": 128,
+        "h": 128,
+        "u0": 0.904297,
+        "v0": 0.587891,
+        "u1": 0.966797,
+        "v1": 0.650391
+      },
+      "hud/icons/icon_teleport": {
+        "x": 4,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.001953,
+        "v0": 0.652344,
+        "u1": 0.064453,
+        "v1": 0.714844
+      },
+      "hud/icons/icon_ultimate": {
+        "x": 136,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.066406,
+        "v0": 0.652344,
+        "u1": 0.128906,
+        "v1": 0.714844
+      },
+      "hud/icons/icon_water_bomb": {
+        "x": 268,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.130859,
+        "v0": 0.652344,
+        "u1": 0.193359,
+        "v1": 0.714844
+      },
+      "hud/icons/icon_wind_shift": {
+        "x": 400,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.195312,
+        "v0": 0.652344,
+        "u1": 0.257812,
+        "v1": 0.714844
+      },
+      "hud/panel_9patch": {
+        "x": 532,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.259766,
+        "v0": 0.652344,
+        "u1": 0.322266,
+        "v1": 0.714844
+      },
+      "hud/weather/weather_clear": {
+        "x": 664,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.324219,
+        "v0": 0.652344,
+        "u1": 0.386719,
+        "v1": 0.714844
+      },
+      "hud/weather/weather_gust": {
+        "x": 796,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.388672,
+        "v0": 0.652344,
+        "u1": 0.451172,
+        "v1": 0.714844
+      },
+      "hud/weather/weather_high_tide": {
+        "x": 928,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.453125,
+        "v0": 0.652344,
+        "u1": 0.515625,
+        "v1": 0.714844
+      },
+      "hud/weather/weather_low_tide": {
+        "x": 1060,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.517578,
+        "v0": 0.652344,
+        "u1": 0.580078,
+        "v1": 0.714844
+      },
+      "hud/weather/weather_rain": {
+        "x": 1192,
+        "y": 1336,
+        "w": 128,
+        "h": 128,
+        "u0": 0.582031,
+        "v0": 0.652344,
+        "u1": 0.644531,
+        "v1": 0.714844
+      },
+      "hud/power_gauge_needle": {
+        "x": 1324,
+        "y": 1336,
+        "w": 48,
+        "h": 112,
+        "u0": 0.646484,
+        "v0": 0.652344,
+        "u1": 0.669922,
+        "v1": 0.707031
+      },
+      "hud/power_gauge_prev_marker": {
+        "x": 1376,
+        "y": 1336,
+        "w": 44,
+        "h": 108,
+        "u0": 0.671875,
+        "v0": 0.652344,
+        "u1": 0.693359,
+        "v1": 0.705078
+      },
+      "hud/turn_bar_frame": {
+        "x": 4,
+        "y": 1468,
+        "w": 800,
+        "h": 88,
+        "u0": 0.001953,
+        "v0": 0.716797,
+        "u1": 0.392578,
+        "v1": 0.759766
+      },
+      "hud/wind_gauge_frame": {
+        "x": 808,
+        "y": 1468,
+        "w": 220,
+        "h": 72,
+        "u0": 0.394531,
+        "v0": 0.716797,
+        "u1": 0.501953,
+        "v1": 0.751953
+      }
+    }
+  }
+}

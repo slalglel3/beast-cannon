@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/hud/sliced/ref_gear_dpad.png",
+  "name": "ref_gear_dpad",
+  "x": 18,
+  "y": 330,
+  "w": 260,
+  "h": 238,
+  "orig_w": 1024,
+  "orig_h": 572,
+  "pivot_x": 130.0,
+  "pivot_y": 119.0,
+  "crop_offset": [
+    18,
+    330
+  ],
+  "crop_size": [
+    260,
+    238
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "turtle",
+  "displayName": "Turtle",
+  "koreanName": "거북이",
+  "facing": "right",
+  "sourceMode": "reference_enhanced",
+  "upgradeDropInPath": "AssetPipeline/raw_highres/turtle.png",
+  "fullSize": {
+    "w": 620,
+    "h": 474
+  },
+  "files": {
+    "full": "output/robots/turtle/full.png",
+    "body": "output/robots/turtle/body.png",
+    "turret": "output/robots/turtle/turret.png",
+    "head_part": "output/robots/turtle/head_part.png"
+  },
+  "parts": {
+    "body": {
+      "cropRect": {
+        "x": 0,
+        "y": 0,
+        "w": 620,
+        "h": 474
+      },
+      "pivotInFull": [
+        0.42,
+        0.54
+      ],
+      "turretCutApplied": true
+    },
+    "turret": {
+      "cropRect": {
+        "x": 163,
+        "y": 8,
+        "w": 370,
+        "h": 131
+      },
+      "pivotInFull": [
+        0.45,
+        0.17
+      ],
+      "pivotLocal": [
+        0.3135,
+        0.554
+      ],
+      "muzzleLocal": [
+        0.9586,
+        0.156
+      ],
+      "muzzleInFull": [
+        0.835,
+        0.06
+      ]
+    },
+    "head_part": {
+      "cropRect": {
+        "x": 417,
+        "y": 189,
+        "w": 192,
+        "h": 144
+      },
+      "mode": "overlay_crop",
+      "pivotInFull": [
+        0.69,
+        0.56
+      ],
+      "pivotLocal": [
+        0.0562,
+        0.5308
+      ]
+    }
+  },
+  "pivots": {
+    "bodyCenter": [
+      0.42,
+      0.54
+    ],
+    "feetGroundY": 0.955,
+    "turretPivot": [
+      0.45,
+      0.17
+    ],
+    "muzzleTip": [
+      0.835,
+      0.06
+    ],
+    "headPivot": [
+      0.69,
+      0.56
+    ],
+    "jawPivot": [
+      0.89,
+      0.59
+    ],
+    "tailPivot": [
+      0.11,
+      0.65
+    ],
+    "eyePos": [
+      0.875,
+      0.5
+    ],
+    "legPivots": [
+      {
+        "name": "hindNear",
+        "pos": [
+          0.16,
+          0.68
+        ]
+      },
+      {
+        "name": "hindFar",
+        "pos": [
+          0.42,
+          0.72
+        ]
+      },
+      {
+        "name": "frontNear",
+        "pos": [
+          0.54,
+          0.67
+        ]
+      },
+      {
+        "name": "frontFar",
+        "pos": [
+          0.81,
+          0.66
+        ]
+      }
+    ]
+  },
+  "weaponMount": {
+    "turretType": "shell_tank_turret",
+    "recoilPx": 9,
+    "aimMinDeg": -10,
+    "aimMaxDeg": 65
+  },
+  "motionHints": {
+    "gaitType": "slow_waddle",
+    "locomotionMode": "amphibious",
+    "strideCycleHz": 0.7,
+    "bodyBobPx": 2.5,
+    "bodyPitchDeg": 2.2,
+    "headRetractPx": 68,
+    "tailWaveDeg": 6.0,
+    "roarEvent": "turtle_hiss_peek",
+    "roarJawDeg": 10,
+    "roarHeadTiltDeg": 5,
+    "roarDurationSec": 0.85,
+    "idleFidgets": [
+      "head_peek",
+      "blink",
+      "shell_settle"
+    ],
+    "specialTriggers": [
+      "shell_retract_defense",
+      "shell_deploy_attack"
+    ]
+  }
+}

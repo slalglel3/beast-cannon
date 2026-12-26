@@ -1,0 +1,59 @@
+[
+  {
+    "id": "repair_kit",
+    "enumName": "RepairKit",
+    "displayName": "Repair Kit",
+    "description": "Restores 25% of maximum HP immediately.",
+    "healRatio": 0.25,
+    "usesPerMatch": 1,
+    "icon": "icon_repair_kit"
+  },
+  {
+    "id": "double_shot",
+    "enumName": "DoubleShot",
+    "displayName": "Double Shot",
+    "description": "Next basic cannon attack fires 2 projectiles at 75% damage each.",
+    "projectileCount": 2,
+    "damageMultiplier": 0.75,
+    "usesPerMatch": 1,
+    "icon": "icon_double_fire"
+  },
+  {
+    "id": "power_up",
+    "enumName": "PowerUp",
+    "displayName": "Power Up",
+    "description": "Increases outgoing damage by +30% for the current turn.",
+    "outgoingMultiplier": 1.30,
+    "durationTurns": 1,
+    "usesPerMatch": 1,
+    "icon": "icon_power_up"
+  },
+  {
+    "id": "teleport",
+    "enumName": "Teleport",
+    "displayName": "Teleport",
+    "description": "Warps the robot instantly to a selected safe coordinate.",
+    "requiresTargetPos": true,
+    "usesPerMatch": 1,
+    "icon": "icon_teleport"
+  },
+  {
+    "id": "wind_shift",
+    "enumName": "WindShift",
+    "displayName": "Wind Shift",
+    "description": "Reverses the current wind direction (or clears weak wind to 0).",
+    "usesPerMatch": 1,
+    "icon": "icon_wind_shift"
+  },
+  {
+    "id": "water_bomb",
+    "enumName": "WaterBomb",
+    "displayName": "Water Bomb",
+    "description": "Creates a water puddle at target location and extinguishes nearby fires.",
+    "puddleHalfWidth": 65,
+    "extinguishRadius": 105,
+    "requiresTargetPos": true,
+    "usesPerMatch": 1,
+    "icon": "icon_water_bomb"
+  }
+]

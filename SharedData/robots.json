@@ -1,0 +1,381 @@
+[
+  {
+    "id": "lion",
+    "displayName": "Lion",
+    "role": "All-Rounder Leader",
+    "habitat": "Land",
+    "maxHp": 1000,
+    "maxFuel": 120,
+    "moveSpeed": 100,
+    "fuelPerPx": 0.65,
+    "minAimAngleDeg": -15,
+    "maxAimAngleDeg": 68,
+    "maxSlopeDeg": 48,
+    "stepClimbHeight": 18,
+    "slopeFuelPenalty": 1.0,
+    "radius": 24,
+    "maxLaunchSpeed": 820,
+    "passiveSummary": "20% critical strike chance dealing 2.0x damage with golden roar shockwave.",
+    "roarEventName": "lion_roar",
+    "roarIntervalSec": 7.0,
+    "roarDurationSec": 0.95,
+    "parameters": {
+      "critChance": 0.20,
+      "critMultiplier": 2.0
+    },
+    "weapons": [
+      { "id": "solar_shell", "displayName": "Solar Shell", "slot": "Basic", "damage": 145, "blastRadius": 36, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.0, "knockback": 185, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "ember_fang", "displayName": "Ember Fang", "slot": "Special", "damage": 165, "blastRadius": 44, "blastShape": "EllipseWide", "element": "Fire", "projectileSpeedScale": 1.05, "knockback": 210, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "king_roar_barrage", "displayName": "King's Roar Barrage", "slot": "Ultimate", "damage": 115, "blastRadius": 40, "blastShape": "Circle", "element": "Fire", "projectileSpeedScale": 1.1, "knockback": 240, "cooldownTurns": 0, "projectileCount": 3, "spreadDeg": 6, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "giraffe",
+    "displayName": "Giraffe",
+    "role": "High-Angle Sniper",
+    "habitat": "Land",
+    "maxHp": 920,
+    "maxFuel": 125,
+    "moveSpeed": 95,
+    "fuelPerPx": 0.60,
+    "minAimAngleDeg": -10,
+    "maxAimAngleDeg": 88,
+    "maxSlopeDeg": 70,
+    "stepClimbHeight": 34,
+    "slopeFuelPenalty": 0.25,
+    "radius": 24,
+    "maxLaunchSpeed": 900,
+    "passiveSummary": "Ultra-high 88° aim elevation, 70° slope climb, and minimal terrain climb penalty (0.25x).",
+    "roarEventName": "giraffe_hum",
+    "roarIntervalSec": 9.5,
+    "roarDurationSec": 0.85,
+    "parameters": {
+      "maxAimAngleDeg": 88,
+      "maxSlopeDeg": 70,
+      "slopeFuelPenalty": 0.25
+    },
+    "weapons": [
+      { "id": "rail_bolt", "displayName": "Rail Bolt", "slot": "Basic", "damage": 140, "blastRadius": 30, "blastShape": "Circle", "element": "Kinetic", "projectileSpeedScale": 1.12, "knockback": 150, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "sky_drop_round", "displayName": "Sky-Drop Round", "slot": "Special", "damage": 175, "blastRadius": 42, "blastShape": "EllipseTall", "element": "Explosive", "projectileSpeedScale": 1.18, "knockback": 190, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "zenith_salvo", "displayName": "Zenith Twin Salvo", "slot": "Ultimate", "damage": 150, "blastRadius": 38, "blastShape": "EllipseTall", "element": "Pierce", "projectileSpeedScale": 1.25, "knockback": 220, "cooldownTurns": 0, "projectileCount": 2, "spreadDeg": 4, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "elephant",
+    "displayName": "Elephant",
+    "role": "Heavy Seismic Bruiser",
+    "habitat": "Land",
+    "maxHp": 1200,
+    "maxFuel": 110,
+    "moveSpeed": 72,
+    "fuelPerPx": 0.78,
+    "minAimAngleDeg": -12,
+    "maxAimAngleDeg": 64,
+    "maxSlopeDeg": 42,
+    "stepClimbHeight": 16,
+    "slopeFuelPenalty": 1.15,
+    "radius": 28,
+    "maxLaunchSpeed": 780,
+    "passiveSummary": "Every step triggers GroundTremorEvent shifting nearby IShakable units/boulders by [-3, +3] px.",
+    "roarEventName": "elephant_trumpet",
+    "roarIntervalSec": 8.0,
+    "roarDurationSec": 1.1,
+    "parameters": {
+      "tremorRadius": 180,
+      "tremorShiftMin": -3,
+      "tremorShiftMax": 3,
+      "stepDistance": 12
+    },
+    "weapons": [
+      { "id": "heavy_mortar", "displayName": "Heavy Mortar", "slot": "Basic", "damage": 155, "blastRadius": 46, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 0.96, "knockback": 235, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "geyser_spray", "displayName": "Trunk Geyser", "slot": "Special", "damage": 125, "blastRadius": 54, "blastShape": "EllipseWide", "element": "Water", "projectileSpeedScale": 0.95, "knockback": 260, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "quake_barrage", "displayName": "Seismic Collapse", "slot": "Ultimate", "damage": 230, "blastRadius": 66, "blastShape": "EllipseWide", "element": "Explosive", "projectileSpeedScale": 0.92, "knockback": 320, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "turtle",
+    "displayName": "Turtle",
+    "role": "Fortress Tank",
+    "habitat": "Amphibious",
+    "maxHp": 1150,
+    "maxFuel": 100,
+    "moveSpeed": 68,
+    "fuelPerPx": 0.72,
+    "minAimAngleDeg": -12,
+    "maxAimAngleDeg": 66,
+    "maxSlopeDeg": 44,
+    "stepClimbHeight": 15,
+    "slopeFuelPenalty": 1.05,
+    "radius": 24,
+    "maxLaunchSpeed": 790,
+    "passiveSummary": "Amphibious. Toggle Defense Mode to retract into shell: 0.35x incoming damage, slower speed/fuel/slope.",
+    "roarEventName": "turtle_hiss",
+    "roarIntervalSec": 10.5,
+    "roarDurationSec": 0.7,
+    "parameters": {
+      "defenseIncomingMultiplier": 0.35,
+      "defenseSpeedScale": 0.45,
+      "defenseMaxFuelScale": 0.50,
+      "defenseMaxSlopeDeg": 22
+    },
+    "weapons": [
+      { "id": "shell_shot", "displayName": "Shell Cannon", "slot": "Basic", "damage": 135, "blastRadius": 38, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 0.98, "knockback": 180, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "tidal_lob", "displayName": "Tidal Lob", "slot": "Special", "damage": 145, "blastRadius": 48, "blastShape": "Circle", "element": "Water", "projectileSpeedScale": 0.96, "knockback": 220, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "bastion_pulse", "displayName": "Bastion Pulse", "slot": "Ultimate", "damage": 195, "blastRadius": 60, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.0, "knockback": 290, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "chameleon",
+    "displayName": "Chameleon",
+    "role": "Stealth Disruptor",
+    "habitat": "Land",
+    "maxHp": 850,
+    "maxFuel": 130,
+    "moveSpeed": 105,
+    "fuelPerPx": 0.60,
+    "minAimAngleDeg": -15,
+    "maxAimAngleDeg": 72,
+    "maxSlopeDeg": 52,
+    "stepClimbHeight": 20,
+    "slopeFuelPenalty": 0.85,
+    "radius": 22,
+    "maxLaunchSpeed": 840,
+    "passiveSummary": "Auto-camouflages at turn start; moving breaks stealth. Fired projectile trajectory stays visible to all!",
+    "roarEventName": "chameleon_click",
+    "roarIntervalSec": 8.5,
+    "roarDurationSec": 0.65,
+    "parameters": {
+      "trajectoryAlwaysVisible": 1
+    },
+    "weapons": [
+      { "id": "prism_bolt", "displayName": "Prism Bolt", "slot": "Basic", "damage": 135, "blastRadius": 32, "blastShape": "Circle", "element": "Electric", "projectileSpeedScale": 1.08, "knockback": 140, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "arc_spark", "displayName": "Optical Arc", "slot": "Special", "damage": 155, "blastRadius": 44, "blastShape": "Circle", "element": "Electric", "projectileSpeedScale": 1.12, "knockback": 165, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "mirage_storm", "displayName": "Mirage Volt Storm", "slot": "Ultimate", "damage": 110, "blastRadius": 38, "blastShape": "Circle", "element": "Electric", "projectileSpeedScale": 1.1, "knockback": 180, "cooldownTurns": 0, "projectileCount": 3, "spreadDeg": 7, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "leopard",
+    "displayName": "Leopard",
+    "role": "Agile Striker",
+    "habitat": "Land",
+    "maxHp": 880,
+    "maxFuel": 150,
+    "moveSpeed": 130,
+    "fuelPerPx": 0.52,
+    "minAimAngleDeg": -15,
+    "maxAimAngleDeg": 68,
+    "maxSlopeDeg": 55,
+    "stepClimbHeight": 22,
+    "slopeFuelPenalty": 0.70,
+    "radius": 22,
+    "maxLaunchSpeed": 830,
+    "passiveSummary": "Context parabolic leap clears ledges and rocks up to MaxJumpHeight (90px) for 25 fuel.",
+    "roarEventName": "leopard_growl",
+    "roarIntervalSec": 7.5,
+    "roarDurationSec": 0.75,
+    "parameters": {
+      "maxJumpHeight": 90,
+      "maxJumpDistance": 120,
+      "jumpFuelCost": 25
+    },
+    "weapons": [
+      { "id": "twin_dart", "displayName": "Twin Golden Dart", "slot": "Basic", "damage": 78, "blastRadius": 26, "blastShape": "Circle", "element": "Kinetic", "projectileSpeedScale": 1.08, "knockback": 120, "cooldownTurns": 0, "projectileCount": 2, "spreadDeg": 3.5, "requiresFullGauge": false },
+      { "id": "pounce_blast", "displayName": "Pounce Charge", "slot": "Special", "damage": 165, "blastRadius": 38, "blastShape": "EllipseWide", "element": "Explosive", "projectileSpeedScale": 1.04, "knockback": 215, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "gilded_flurry", "displayName": "Gilded Flurry", "slot": "Ultimate", "damage": 95, "blastRadius": 30, "blastShape": "Circle", "element": "Kinetic", "projectileSpeedScale": 1.15, "knockback": 140, "cooldownTurns": 0, "projectileCount": 3, "spreadDeg": 5, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "eagle",
+    "displayName": "Eagle",
+    "role": "Aerial Raider",
+    "habitat": "Aerial",
+    "maxHp": 840,
+    "maxFuel": 160,
+    "moveSpeed": 135,
+    "fuelPerPx": 0.48,
+    "minAimAngleDeg": -40,
+    "maxAimAngleDeg": 65,
+    "maxSlopeDeg": 60,
+    "stepClimbHeight": 24,
+    "slopeFuelPenalty": 0.50,
+    "radius": 24,
+    "maxLaunchSpeed": 820,
+    "passiveSummary": "Free airborne flight ignoring water; taking ANY damage mid-flight triggers ForceCrash + fall damage!",
+    "roarEventName": "eagle_screech",
+    "roarIntervalSec": 6.8,
+    "roarDurationSec": 0.85,
+    "parameters": {
+      "crashDamagePerPx": 0.45,
+      "airFuelBonus": 40
+    },
+    "weapons": [
+      { "id": "talon_bomb", "displayName": "Talon Bomb", "slot": "Basic", "damage": 135, "blastRadius": 34, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.02, "knockback": 175, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "gale_feather", "displayName": "Gale Feather", "slot": "Special", "damage": 145, "blastRadius": 40, "blastShape": "Directional", "element": "Kinetic", "projectileSpeedScale": 1.16, "knockback": 240, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "dive_payload", "displayName": "Skybreaker Payload", "slot": "Ultimate", "damage": 120, "blastRadius": 42, "blastShape": "EllipseTall", "element": "Fire", "projectileSpeedScale": 1.05, "knockback": 210, "cooldownTurns": 0, "projectileCount": 3, "spreadDeg": 8, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "rhinoceros",
+    "displayName": "Rhinoceros",
+    "role": "Ramming Juggernaut",
+    "habitat": "Land",
+    "maxHp": 1180,
+    "maxFuel": 115,
+    "moveSpeed": 90,
+    "fuelPerPx": 0.68,
+    "minAimAngleDeg": -12,
+    "maxAimAngleDeg": 60,
+    "maxSlopeDeg": 46,
+    "stepClimbHeight": 18,
+    "slopeFuelPenalty": 1.0,
+    "radius": 26,
+    "maxLaunchSpeed": 790,
+    "passiveSummary": "Colliding with robots/boulders pushes them back violently, dealing RamDamage to BOTH self (40) and target (95).",
+    "roarEventName": "rhino_snort",
+    "roarIntervalSec": 7.8,
+    "roarDurationSec": 0.8,
+    "parameters": {
+      "ramSelfDamage": 40,
+      "ramTargetDamage": 95,
+      "ramPushForce": 220,
+      "ramCooldown": 1
+    },
+    "weapons": [
+      { "id": "horn_slug", "displayName": "Horn Slug", "slot": "Basic", "damage": 145, "blastRadius": 36, "blastShape": "Circle", "element": "Kinetic", "projectileSpeedScale": 1.02, "knockback": 230, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "battering_shell", "displayName": "Battering Shell", "slot": "Special", "damage": 160, "blastRadius": 48, "blastShape": "EllipseWide", "element": "Explosive", "projectileSpeedScale": 0.98, "knockback": 310, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "stampede_blast", "displayName": "Iron Stampede", "slot": "Ultimate", "damage": 225, "blastRadius": 58, "blastShape": "EllipseWide", "element": "Explosive", "projectileSpeedScale": 1.0, "knockback": 360, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "crocodile",
+    "displayName": "Crocodile",
+    "role": "Ambush Grappler",
+    "habitat": "Amphibious",
+    "maxHp": 1080,
+    "maxFuel": 115,
+    "moveSpeed": 86,
+    "fuelPerPx": 0.65,
+    "minAimAngleDeg": -15,
+    "maxAimAngleDeg": 62,
+    "maxSlopeDeg": 45,
+    "stepClimbHeight": 16,
+    "slopeFuelPenalty": 1.0,
+    "radius": 25,
+    "maxLaunchSpeed": 800,
+    "passiveSummary": "Amphibious. When adjacent (<=46px), BiteAndThrow grabs, thrashes, deals 110 Bite dmg & hurls randomly!",
+    "roarEventName": "croc_snap",
+    "roarIntervalSec": 8.2,
+    "roarDurationSec": 0.72,
+    "parameters": {
+      "grabRange": 46,
+      "biteDamage": 110,
+      "throwAngleMin": 25,
+      "throwAngleMax": 155,
+      "throwSpeedMin": 280,
+      "throwSpeedMax": 560
+    },
+    "weapons": [
+      { "id": "swamp_mortar", "displayName": "Swamp Mortar", "slot": "Basic", "damage": 140, "blastRadius": 36, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.0, "knockback": 180, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "bog_splash", "displayName": "Bog Splash", "slot": "Special", "damage": 135, "blastRadius": 50, "blastShape": "EllipseWide", "element": "Water", "projectileSpeedScale": 0.98, "knockback": 225, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "death_roll_charge", "displayName": "Apex Crunch", "slot": "Ultimate", "damage": 215, "blastRadius": 52, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.04, "knockback": 295, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "wolf",
+    "displayName": "Wolf",
+    "role": "Pack Summoner",
+    "habitat": "Land",
+    "maxHp": 940,
+    "maxFuel": 130,
+    "moveSpeed": 112,
+    "fuelPerPx": 0.58,
+    "minAimAngleDeg": -15,
+    "maxAimAngleDeg": 70,
+    "maxSlopeDeg": 52,
+    "stepClimbHeight": 20,
+    "slopeFuelPenalty": 0.85,
+    "radius": 23,
+    "maxLaunchSpeed": 830,
+    "passiveSummary": "Summons 1 autonomous WolfPup each turn (max 5). Pups roam outward, bite+detonate on hit or turn 5, destroying terrain!",
+    "roarEventName": "wolf_howl",
+    "roarIntervalSec": 7.2,
+    "roarDurationSec": 1.15,
+    "parameters": {
+      "maxActivePups": 5,
+      "pupMaxTurns": 5,
+      "pupStepDist": 28,
+      "pupBiteDamage": 65,
+      "pupCraterRadius": 34
+    },
+    "weapons": [
+      { "id": "howl_rocket", "displayName": "Howl Rocket", "slot": "Basic", "damage": 130, "blastRadius": 34, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.05, "knockback": 175, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "pack_pod", "displayName": "Twin Pack Pod", "slot": "Special", "damage": 85, "blastRadius": 30, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.06, "knockback": 150, "cooldownTurns": 2, "projectileCount": 2, "spreadDeg": 5, "requiresFullGauge": false },
+      { "id": "lunar_salvo", "displayName": "Lunar Missile Salvo", "slot": "Ultimate", "damage": 95, "blastRadius": 36, "blastShape": "Circle", "element": "Explosive", "projectileSpeedScale": 1.12, "knockback": 200, "cooldownTurns": 0, "projectileCount": 3, "spreadDeg": 6.5, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "mole",
+    "displayName": "Mole",
+    "role": "Subterranean Sapper",
+    "habitat": "Subterranean",
+    "maxHp": 960,
+    "maxFuel": 125,
+    "moveSpeed": 92,
+    "fuelPerPx": 0.62,
+    "minAimAngleDeg": -15,
+    "maxAimAngleDeg": 66,
+    "maxSlopeDeg": 55,
+    "stepClimbHeight": 20,
+    "slopeFuelPenalty": 0.80,
+    "radius": 22,
+    "maxLaunchSpeed": 790,
+    "passiveSummary": "Burrow through Soil tunnels. Staying underground >=3 turns forces surfacing next turn or takes 90 Suffocation dmg/turn!",
+    "roarEventName": "mole_sniff",
+    "roarIntervalSec": 9.0,
+    "roarDurationSec": 0.7,
+    "parameters": {
+      "maxSafeUndergroundTurns": 3,
+      "suffocationDamage": 90,
+      "digFuelMultiplier": 1.15,
+      "tunnelRadius": 20
+    },
+    "weapons": [
+      { "id": "drill_shell", "displayName": "Drill Shell", "slot": "Basic", "damage": 135, "blastRadius": 40, "blastShape": "EllipseTall", "element": "Explosive", "projectileSpeedScale": 0.98, "knockback": 175, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "sinkhole_bomb", "displayName": "Sinkhole Bomb", "slot": "Special", "damage": 140, "blastRadius": 54, "blastShape": "EllipseTall", "element": "Explosive", "projectileSpeedScale": 0.95, "knockback": 210, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "core_rupture", "displayName": "Core Rupture", "slot": "Ultimate", "damage": 205, "blastRadius": 64, "blastShape": "Circle", "element": "Fire", "projectileSpeedScale": 1.0, "knockback": 270, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": true }
+    ]
+  },
+  {
+    "id": "shark",
+    "displayName": "Shark",
+    "role": "Aquatic Hunter",
+    "habitat": "Aquatic",
+    "maxHp": 980,
+    "maxFuel": 140,
+    "moveSpeed": 122,
+    "fuelPerPx": 0.54,
+    "minAimAngleDeg": -20,
+    "maxAimAngleDeg": 72,
+    "maxSlopeDeg": 45,
+    "stepClimbHeight": 18,
+    "slopeFuelPenalty": 1.2,
+    "radius": 24,
+    "maxLaunchSpeed": 830,
+    "passiveSummary": "Applies bloodless BleedStatusEffect (3 ticks x 35 dmg, HUD BleedAlert ONLY). Full speed in water + breach leap; dry-land penalty.",
+    "roarEventName": "shark_chomp",
+    "roarIntervalSec": 7.6,
+    "roarDurationSec": 0.78,
+    "parameters": {
+      "bleedTicks": 3,
+      "bleedTickDamage": 35,
+      "hasVisualBlood": 0,
+      "dryLandDamage": 45,
+      "breachSpeed": 420
+    },
+    "weapons": [
+      { "id": "torpedo_shot", "displayName": "Hydro Torpedo", "slot": "Basic", "damage": 130, "blastRadius": 35, "blastShape": "Circle", "element": "Water", "projectileSpeedScale": 1.04, "knockback": 180, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "serrated_lance", "displayName": "Serrated Lance", "slot": "Special", "damage": 150, "blastRadius": 32, "blastShape": "Directional", "element": "Pierce", "projectileSpeedScale": 1.14, "knockback": 190, "cooldownTurns": 2, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": false },
+      { "id": "maelstrom_bite", "displayName": "Maelstrom Surge", "slot": "Ultimate", "damage": 200, "blastRadius": 56, "blastShape": "EllipseWide", "element": "Water", "projectileSpeedScale": 1.05, "knockback": 280, "cooldownTurns": 0, "projectileCount": 1, "spreadDeg": 0, "requiresFullGauge": true }
+    ]
+  }
+]

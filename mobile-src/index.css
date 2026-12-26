@@ -1,0 +1,160 @@
+/* Beast Cannon — Offline Landscape Mobile Base Styles (Zero External Fonts/CDN) */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #0d1620;
+  color: #f4efe2;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans KR', sans-serif;
+  overscroll-behavior: none;
+  -webkit-overscroll-behavior: none;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: #0d1620;
+}
+
+.safe-container {
+  padding-top: max(env(safe-area-inset-top, 0px), 8px);
+  padding-bottom: max(env(safe-area-inset-bottom, 0px), 8px);
+  padding-left: max(env(safe-area-inset-left, 0px), 10px);
+  padding-right: max(env(safe-area-inset-right, 0px), 10px);
+}
+
+.game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+}
+
+.touch-control {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Eco-Mecha Brass / Slate Panel Tokens */
+.mecha-panel {
+  background: linear-gradient(180deg, rgba(24, 38, 52, 0.94) 0%, rgba(12, 20, 30, 0.96) 100%);
+  border: 2px solid #c9973e;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 224, 148, 0.25);
+  border-radius: 12px;
+}
+
+.mecha-pill {
+  background: rgba(14, 24, 34, 0.86);
+  border: 1.5px solid rgba(217, 164, 65, 0.65);
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.mecha-btn {
+  appearance: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 800;
+  color: #f8f2e2;
+  background: linear-gradient(180deg, #2d4256 0%, #1a2a38 100%);
+  border: 2px solid #b88a34;
+  border-radius: 10px;
+  padding: 6px 12px;
+  box-shadow: 0 3px 0 #0d1620, inset 0 1px 0 rgba(255, 230, 170, 0.2);
+  transition: transform 80ms ease, filter 80ms ease, border-color 120ms ease;
+  touch-action: manipulation;
+}
+
+.mecha-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #0d1620;
+  filter: brightness(1.08);
+}
+
+.mecha-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.mecha-btn-primary {
+  background: linear-gradient(180deg, #e5a93a 0%, #b57414 100%);
+  color: #1f1302;
+  border-color: #ffe39a;
+  box-shadow: 0 4px 0 #5b3805, 0 6px 16px rgba(229, 169, 58, 0.32), inset 0 1px 0 rgba(255, 248, 220, 0.6);
+}
+
+.mecha-btn-active {
+  background: linear-gradient(180deg, #3e704f 0%, #244a32 100%);
+  border-color: #7ef0a2;
+  color: #eafff0;
+}
+
+.mecha-btn-danger {
+  background: linear-gradient(180deg, #9c4d2e 0%, #6d2e16 100%);
+  border-color: #f3b267;
+  color: #fff2e0;
+}
+
+.scroll-y {
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+.scroll-y::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scroll-y::-webkit-scrollbar-thumb {
+  background: rgba(217, 164, 65, 0.55);
+  border-radius: 3px;
+}
+
+/* Portrait phone warning overlay */
+.portrait-guard {
+  display: none;
+}
+
+@media (orientation: portrait) and (max-width: 720px) {
+  .portrait-guard {
+    display: flex;
+  }
+}
+
+/* Brass BleedAlert pulsing ring animation (STRICTLY BLOODLESS amber/brass) */
+@keyframes amberPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 198, 70, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 14px 4px rgba(255, 198, 70, 0.25);
+  }
+}
+
+.bleed-alert-pulse {
+  animation: amberPulse 0.9s infinite ease-in-out;
+}

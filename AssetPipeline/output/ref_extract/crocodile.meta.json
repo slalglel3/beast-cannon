@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/ref_extract/crocodile.png",
+  "name": "crocodile",
+  "x": 2,
+  "y": 412,
+  "w": 251,
+  "h": 150,
+  "orig_w": 1024,
+  "orig_h": 576,
+  "pivot_x": 125.5,
+  "pivot_y": 150.0,
+  "crop_offset": [
+    2,
+    412
+  ],
+  "crop_size": [
+    251,
+    162
+  ]
+}

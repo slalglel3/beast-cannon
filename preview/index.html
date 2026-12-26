@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beast Cannon — Live Animal Motion &amp; HUD Preview</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Battle Turn Bar (8-player round-robin, 15s timer, wind, weather forecast) -->
+    <header class="top-bar" id="top-bar">
+      <div class="brand">
+        <span class="brand-gear">⚙</span>
+        <div>
+          <strong>BEAST CANNON</strong>
+          <span class="subtitle">Eco-Mecha Motion &amp; HUD Studio</span>
+        </div>
+      </div>
+
+      <div class="turn-queue" id="turn-queue" aria-label="8-player round-robin turn queue"></div>
+
+      <div class="env-readouts">
+        <div class="pill timer-pill" title="Fixed 15s turn timer">
+          <span class="pill-dot" id="timer-dot"></span>
+          <span id="timer-text">15s</span>
+        </div>
+        <div class="pill wind-pill" id="wind-pill" title="Click to randomize wind">
+          <span id="wind-arrow">→</span>
+          <span id="wind-val">2.4</span>
+        </div>
+        <button class="pill weather-pill" id="btn-weather" type="button" title="Cycle weather forecast">
+          <span id="weather-icon">☀</span>
+          <span id="weather-label">Clear → Rain</span>
+        </button>
+        <span class="asset-badge" id="asset-badge">Loading assets…</span>
+      </div>
+    </header>
+
+    <!-- Main Stage + Sidebar Controls -->
+    <main class="workspace">
+      <section class="stage-panel">
+        <div class="mode-tabs" role="tablist">
+          <button class="tab-btn active" data-mode="stage" type="button">Stage Scene</button>
+          <button class="tab-btn" data-mode="spotlight" type="button">Spotlight Studio</button>
+          <button class="tab-btn" data-mode="parade" type="button">All 12 Parade</button>
+          <div class="spacer"></div>
+          <label class="toggle-chip">
+            <input type="checkbox" id="chk-auto-roar" checked />
+            Auto Idle Roar
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="chk-show-hud" checked />
+            Show HUD
+          </label>
+          <label class="toggle-chip">
+            <input type="checkbox" id="chk-sound" />
+            Synth SFX
+          </label>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="stage-canvas" width="1280" height="640"></canvas>
+
+          <!-- Floating eco-mecha bottom HUD overlay matching hud_concept_bottom.jpg -->
+          <div class="hud-overlay" id="hud-overlay">
+            <!-- Bottom-Left: Brass Gear D-Pad -->
+            <div class="hud-dpad" aria-label="Brass Gear D-Pad">
+              <div class="gear-ring" id="gear-wheel">
+                <canvas id="hud-gear-canvas" width="144" height="144"></canvas>
+              </div>
+              <button class="dpad-btn up" id="dpad-up" type="button" title="Aim Up (W/↑)">▲</button>
+              <button class="dpad-btn down" id="dpad-down" type="button" title="Aim Down (S/↓)">▼</button>
+              <button class="dpad-btn left" id="dpad-left" type="button" title="Walk Left (A/←)">◀</button>
+              <button class="dpad-btn right" id="dpad-right" type="button" title="Walk Right (D/→)">▶</button>
+              <button class="dpad-center" id="dpad-center" type="button" title="Fire / Context Action (Space)">FIRE</button>
+            </div>
+
+            <!-- Bottom-Center: Arc Power Gauge (0-50-100%) + 6-Slot Action Bar -->
+            <div class="hud-center-stack">
+              <div class="power-gauge-wrap">
+                <canvas id="hud-gauge-canvas" width="380" height="106"></canvas>
+              </div>
+              <div class="action-slots" id="action-slots"></div>
+            </div>
+
+            <!-- Bottom-Right: Dual-Chamber Glass Orb (HP | FUEL split by vertical brass divider) -->
+            <div class="hud-orb-wrap" title="Left: HP | Right: FUEL (Bloodless BleedAlert supported)">
+              <canvas id="hud-orb-canvas" width="154" height="154"></canvas>
+              <div class="orb-badges">
+                <span class="orb-badge bleed" id="orb-bleed-badge" hidden>⚠ LEAK</span>
+                <span class="orb-badge surface" id="orb-surface-badge" hidden>▲ SURFACE!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Inspector: Pick animal & trigger natural behaviors -->
+      <aside class="controls-panel">
+        <h2>Roster (12 + Pup)</h2>
+        <div class="roster-grid" id="roster-grid"></div>
+
+        <div class="inspector-card" id="species-info">
+          <div class="info-head">
+            <strong id="info-name">Lion</strong>
+            <span class="habitat-tag" id="info-habitat">Land</span>
+          </div>
+          <p id="info-gimmick">20% crit chance (2.0× dmg). Predatory stride &amp; shockwave roar.</p>
+          <div class="info-stats" id="info-stats"></div>
+        </div>
+
+        <h2>Actions</h2>
+        <div class="action-buttons">
+          <button id="btn-walk" class="ctrl-btn primary" type="button">Pause Walk</button>
+          <button id="btn-roar" class="ctrl-btn accent" type="button">Roar!</button>
+          <button id="btn-fire" class="ctrl-btn warn" type="button">Fire Cannon</button>
+          <button id="btn-special" class="ctrl-btn" type="button">Special Action</button>
+          <button id="btn-turtle" class="ctrl-btn" type="button">Turtle Mode</button>
+          <button id="btn-mole" class="ctrl-btn" type="button">Mole Burrow</button>
+          <button id="btn-bleed" class="ctrl-btn amber" type="button">Bleed Alert</button>
+          <button id="btn-stealth" class="ctrl-btn" type="button">Stealth Toggle</button>
+        </div>
+
+        <h2>Turret &amp; Power</h2>
+        <div class="slider-group">
+          <label>
+            <span>Aim Angle</span>
+            <span id="lbl-aim">28°</span>
+          </label>
+          <input type="range" id="rng-aim" min="-15" max="88" value="28" />
+        </div>
+        <div class="slider-group">
+          <label>
+            <span>Shot Power</span>
+            <span id="lbl-power">62%</span>
+          </label>
+          <input type="range" id="rng-power" min="10" max="100" value="62" />
+        </div>
+        <div class="slider-group">
+          <label>
+            <span>Move Speed</span>
+            <span id="lbl-speed">1.0×</span>
+          </label>
+          <input type="range" id="rng-speed" min="0" max="1.6" step="0.05" value="1.0" />
+        </div>
+
+        <p class="hint">
+          Shortcuts: <kbd>A</kbd>/<kbd>D</kbd> walk · <kbd>W</kbd>/<kbd>S</kbd> aim · <kbd>R</kbd> roar · <kbd>Space</kbd> fire · <kbd>E</kbd> special · <kbd>B</kbd> bloodless leak alert
+        </p>
+      </aside>
+    </main>
+  </div>
+
+  <script src="motion_engine.js"></script>
+  <script src="hud_renderer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

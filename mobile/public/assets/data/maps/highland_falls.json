@@ -1,0 +1,37 @@
+{
+  "mapId": "highland_falls",
+  "displayName": "Highland Waterfall Gorge",
+  "width": 1536,
+  "height": 768,
+  "seed": 3003,
+  "baseWaterLevelY": 570,
+  "tideAmplitude": 30,
+  "abyssY": 760,
+  "waterBodies": [
+    { "id": "upper_lake", "minX": 290, "maxX": 540, "surfaceY": 335 },
+    { "id": "lower_river", "minX": 820, "maxX": 1320, "surfaceY": 570 }
+  ],
+  "boulders": [
+    { "id": "boulder_falls_lip", "x": 635, "y": 280, "radius": 25 },
+    { "id": "boulder_mid_ledge", "x": 715, "y": 385, "radius": 22 }
+  ],
+  "trees": [
+    { "id": "tree_high_1", "x": 165, "y": 265, "trunkHeight": 84 },
+    { "id": "tree_low_1", "x": 1390, "y": 490, "trunkHeight": 88 }
+  ],
+  "bushes": [
+    { "id": "bush_high_1", "x": 225, "y": 270, "radius": 32 },
+    { "id": "bush_low_1", "x": 790, "y": 500, "radius": 30 },
+    { "id": "bush_low_2", "x": 1345, "y": 495, "radius": 32 }
+  ],
+  "spawnPoints": [
+    { "x": 140, "y": 230, "teamHint": 0 },
+    { "x": 250, "y": 240, "teamHint": 0 },
+    { "x": 410, "y": 295, "teamHint": 0 },
+    { "x": 585, "y": 245, "teamHint": 0 },
+    { "x": 860, "y": 510, "teamHint": 1 },
+    { "x": 1030, "y": 525, "teamHint": 1 },
+    { "x": 1220, "y": 525, "teamHint": 1 },
+    { "x": 1410, "y": 455, "teamHint": 1 }
+  ]
+}

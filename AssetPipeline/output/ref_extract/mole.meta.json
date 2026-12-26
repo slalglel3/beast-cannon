@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/ref_extract/mole.png",
+  "name": "mole",
+  "x": 513,
+  "y": 412,
+  "w": 252,
+  "h": 153,
+  "orig_w": 1024,
+  "orig_h": 576,
+  "pivot_x": 126.0,
+  "pivot_y": 153.0,
+  "crop_offset": [
+    513,
+    412
+  ],
+  "crop_size": [
+    252,
+    162
+  ]
+}

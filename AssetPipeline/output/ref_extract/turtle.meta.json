@@ -1,0 +1,20 @@
+{
+  "file": "/home/slalglel/game/projects/beast-cannon/AssetPipeline/output/ref_extract/turtle.png",
+  "name": "turtle",
+  "x": 769,
+  "y": 34,
+  "w": 253,
+  "h": 157,
+  "orig_w": 1024,
+  "orig_h": 576,
+  "pivot_x": 126.5,
+  "pivot_y": 157.0,
+  "crop_offset": [
+    769,
+    34
+  ],
+  "crop_size": [
+    253,
+    160
+  ]
+}

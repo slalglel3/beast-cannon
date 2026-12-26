@@ -1,0 +1,163 @@
+{
+  "id": "rhinoceros",
+  "displayName": "Rhinoceros",
+  "koreanName": "코뿔소",
+  "facing": "right",
+  "sourceMode": "reference_enhanced",
+  "upgradeDropInPath": "AssetPipeline/raw_highres/rhinoceros.png",
+  "fullSize": {
+    "w": 600,
+    "h": 411
+  },
+  "files": {
+    "full": "output/robots/rhinoceros/full.png",
+    "body": "output/robots/rhinoceros/body.png",
+    "turret": "output/robots/rhinoceros/turret.png",
+    "head_part": "output/robots/rhinoceros/head_part.png"
+  },
+  "parts": {
+    "body": {
+      "cropRect": {
+        "x": 0,
+        "y": 0,
+        "w": 600,
+        "h": 411
+      },
+      "pivotInFull": [
+        0.48,
+        0.54
+      ],
+      "turretCutApplied": true
+    },
+    "turret": {
+      "cropRect": {
+        "x": 140,
+        "y": 10,
+        "w": 200,
+        "h": 121
+      },
+      "pivotInFull": [
+        0.33,
+        0.21
+      ],
+      "pivotLocal": [
+        0.29,
+        0.6307
+      ],
+      "muzzleLocal": [
+        0.845,
+        0.274
+      ],
+      "muzzleInFull": [
+        0.515,
+        0.105
+      ]
+    },
+    "head_part": {
+      "cropRect": {
+        "x": 369,
+        "y": 92,
+        "w": 221,
+        "h": 233
+      },
+      "mode": "overlay_crop",
+      "pivotInFull": [
+        0.65,
+        0.48
+      ],
+      "pivotLocal": [
+        0.095,
+        0.4518
+      ]
+    }
+  },
+  "pivots": {
+    "bodyCenter": [
+      0.48,
+      0.54
+    ],
+    "feetGroundY": 0.955,
+    "turretPivot": [
+      0.33,
+      0.21
+    ],
+    "muzzleTip": [
+      0.515,
+      0.105
+    ],
+    "headPivot": [
+      0.65,
+      0.48
+    ],
+    "jawPivot": [
+      0.8,
+      0.68
+    ],
+    "tailPivot": [
+      0.12,
+      0.44
+    ],
+    "eyePos": [
+      0.745,
+      0.5
+    ],
+    "legPivots": [
+      {
+        "name": "hindNear",
+        "pos": [
+          0.17,
+          0.62
+        ]
+      },
+      {
+        "name": "hindFar",
+        "pos": [
+          0.29,
+          0.7
+        ]
+      },
+      {
+        "name": "frontNear",
+        "pos": [
+          0.49,
+          0.6
+        ]
+      },
+      {
+        "name": "frontFar",
+        "pos": [
+          0.66,
+          0.7
+        ]
+      }
+    ]
+  },
+  "weaponMount": {
+    "turretType": "dorsal_mortar_cannon",
+    "recoilPx": 11,
+    "aimMinDeg": -12,
+    "aimMaxDeg": 68
+  },
+  "motionHints": {
+    "gaitType": "heavy_trot_charge",
+    "locomotionMode": "quadruped",
+    "strideCycleHz": 1.05,
+    "bodyBobPx": 6,
+    "bodyPitchDeg": 3.0,
+    "tailWaveDeg": 12.0,
+    "roarEvent": "rhino_snort",
+    "roarJawDeg": 8,
+    "roarHeadTiltDeg": 10,
+    "roarDurationSec": 0.95,
+    "idleFidgets": [
+      "ear_flick",
+      "nostril_steam",
+      "horn_toss",
+      "weight_shift"
+    ],
+    "specialTriggers": [
+      "ram_charge_gallop",
+      "steam_snort_puff"
+    ]
+  }
+}

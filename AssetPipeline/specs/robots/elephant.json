@@ -1,0 +1,171 @@
+{
+  "id": "elephant",
+  "displayName": "Elephant",
+  "koreanName": "코끼리",
+  "facing": "right",
+  "sourceMode": "reference_enhanced",
+  "upgradeDropInPath": "AssetPipeline/raw_highres/elephant.png",
+  "fullSize": {
+    "w": 620,
+    "h": 431
+  },
+  "files": {
+    "full": "output/robots/elephant/full.png",
+    "body": "output/robots/elephant/body.png",
+    "turret": "output/robots/elephant/turret.png",
+    "head_part": "output/robots/elephant/head_part.png"
+  },
+  "parts": {
+    "body": {
+      "cropRect": {
+        "x": 0,
+        "y": 0,
+        "w": 620,
+        "h": 431
+      },
+      "pivotInFull": [
+        0.42,
+        0.53
+      ],
+      "turretCutApplied": true
+    },
+    "turret": {
+      "cropRect": {
+        "x": 113,
+        "y": 8,
+        "w": 278,
+        "h": 125
+      },
+      "pivotInFull": [
+        0.31,
+        0.21
+      ],
+      "pivotLocal": [
+        0.2849,
+        0.6601
+      ],
+      "muzzleLocal": [
+        0.9317,
+        0.2463
+      ],
+      "muzzleInFull": [
+        0.6,
+        0.09
+      ]
+    },
+    "head_part": {
+      "cropRect": {
+        "x": 262,
+        "y": 73,
+        "w": 350,
+        "h": 285
+      },
+      "mode": "overlay_crop",
+      "pivotInFull": [
+        0.63,
+        0.36
+      ],
+      "pivotLocal": [
+        0.3674,
+        0.2883
+      ]
+    }
+  },
+  "pivots": {
+    "bodyCenter": [
+      0.42,
+      0.53
+    ],
+    "feetGroundY": 0.955,
+    "turretPivot": [
+      0.31,
+      0.21
+    ],
+    "muzzleTip": [
+      0.6,
+      0.09
+    ],
+    "trunkPivot": [
+      0.72,
+      0.44
+    ],
+    "trunkMuzzleTip": [
+      0.96,
+      0.575
+    ],
+    "headPivot": [
+      0.63,
+      0.36
+    ],
+    "jawPivot": [
+      0.73,
+      0.51
+    ],
+    "tailPivot": [
+      0.11,
+      0.45
+    ],
+    "eyePos": [
+      0.685,
+      0.37
+    ],
+    "legPivots": [
+      {
+        "name": "hindNear",
+        "pos": [
+          0.16,
+          0.53
+        ]
+      },
+      {
+        "name": "hindFar",
+        "pos": [
+          0.29,
+          0.62
+        ]
+      },
+      {
+        "name": "frontNear",
+        "pos": [
+          0.47,
+          0.52
+        ]
+      },
+      {
+        "name": "frontFar",
+        "pos": [
+          0.6,
+          0.59
+        ]
+      }
+    ]
+  },
+  "weaponMount": {
+    "turretType": "dual_dorsal_and_trunk_cannon",
+    "recoilPx": 13,
+    "aimMinDeg": -15,
+    "aimMaxDeg": 72
+  },
+  "motionHints": {
+    "gaitType": "heavy_four_beat_stomp",
+    "locomotionMode": "quadruped",
+    "strideCycleHz": 0.8,
+    "bodyBobPx": 4,
+    "bodyPitchDeg": 2.0,
+    "trunkSwingDeg": 14.0,
+    "earFlapDeg": 10.0,
+    "tailWaveDeg": 8.0,
+    "roarEvent": "elephant_trumpet",
+    "roarJawDeg": 14,
+    "roarHeadTiltDeg": -14,
+    "roarDurationSec": 1.35,
+    "idleFidgets": [
+      "ear_flap",
+      "trunk_sway",
+      "weight_shift"
+    ],
+    "specialTriggers": [
+      "ground_tremor_step"
+    ]
+  }
+}

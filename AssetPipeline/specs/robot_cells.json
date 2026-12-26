@@ -1,0 +1,26 @@
+{
+  "source_sheet": "AssetPipeline/raw_assets/animal_robots_12.jpg",
+  "sheet_size": [1024, 576],
+  "grid": {
+    "cols": 4,
+    "rows": 3,
+    "vertical_dividers": [0, 255, 511, 767, 1024],
+    "horizontal_dividers": [0, 196, 383, 576],
+    "inset_px": 2,
+    "label_crop_top_px": 34
+  },
+  "cells": [
+    { "id": "lion",       "label": "LION / 사자",       "col": 0, "row": 0, "crop": [2, 34, 253, 194],   "habitat": "Land",         "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.80 },
+    { "id": "giraffe",    "label": "GIRAFFE / 기린",    "col": 1, "row": 0, "crop": [257, 30, 509, 194], "habitat": "Land",         "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.82 },
+    { "id": "elephant",   "label": "ELEPHANT / 코끼리", "col": 2, "row": 0, "crop": [513, 34, 765, 194], "habitat": "Land",         "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.82 },
+    { "id": "turtle",     "label": "TURTLE / 거북이",   "col": 3, "row": 0, "crop": [769, 34, 1022, 194],"habitat": "Amphibious",   "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.82 },
+    { "id": "chameleon",  "label": "CHAMELEON / 카멜레온","col": 0,"row": 1,"crop": [2, 224, 253, 381],  "habitat": "Land",         "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.80 },
+    { "id": "leopard",    "label": "LEOPARD / 표범",    "col": 1, "row": 1, "crop": [257, 224, 509, 381],"habitat": "Land",         "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.80 },
+    { "id": "eagle",      "label": "EAGLE / 독수리",    "col": 2, "row": 1, "crop": [513, 220, 765, 381],"habitat": "Aerial",       "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.85 },
+    { "id": "rhinoceros", "label": "RHINOCEROS / 코뿔소","col": 3,"row": 1,"crop": [769, 224, 1022, 381],"habitat": "Land",        "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.82 },
+    { "id": "crocodile",  "label": "CROCODILE / 악어",  "col": 0, "row": 2, "crop": [2, 412, 253, 574],  "habitat": "Amphibious",   "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.80 },
+    { "id": "wolf",       "label": "WOLF / 늑대",       "col": 1, "row": 2, "crop": [257, 412, 509, 574],"habitat": "Land",         "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.80 },
+    { "id": "mole",       "label": "MOLE / 두더지",     "col": 2, "row": 2, "crop": [513, 412, 765, 574],"habitat": "Subterranean", "extractor": "backdrop", "bg_threshold": 24, "shadow_y_ratio": 0.85, "has_dirt_mound": true },
+    { "id": "shark",      "label": "SHARK / 상어",      "col": 3, "row": 2, "crop": [769, 412, 1022, 574],"habitat": "Aquatic",     "extractor": "shark_water", "strip_watermark": true }
+  ]
+}

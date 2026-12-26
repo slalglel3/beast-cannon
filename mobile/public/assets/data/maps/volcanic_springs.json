@@ -1,0 +1,37 @@
+{
+  "mapId": "volcanic_springs",
+  "displayName": "Volcanic Hot Springs",
+  "width": 1536,
+  "height": 768,
+  "seed": 4004,
+  "baseWaterLevelY": 565,
+  "tideAmplitude": 28,
+  "abyssY": 760,
+  "waterBodies": [
+    { "id": "west_spring", "minX": 300, "maxX": 540, "surfaceY": 565 },
+    { "id": "east_spring", "minX": 990, "maxX": 1240, "surfaceY": 565 }
+  ],
+  "boulders": [
+    { "id": "boulder_ridge_w", "x": 690, "y": 315, "radius": 24 },
+    { "id": "boulder_ridge_e", "x": 845, "y": 315, "radius": 24 }
+  ],
+  "trees": [
+    { "id": "tree_ash_1", "x": 150, "y": 445, "trunkHeight": 78 },
+    { "id": "tree_ash_2", "x": 1385, "y": 445, "trunkHeight": 78 }
+  ],
+  "bushes": [
+    { "id": "bush_1", "x": 225, "y": 455, "radius": 28 },
+    { "id": "bush_2", "x": 770, "y": 320, "radius": 30 },
+    { "id": "bush_3", "x": 1315, "y": 455, "radius": 28 }
+  ],
+  "spawnPoints": [
+    { "x": 135, "y": 410, "teamHint": 0 },
+    { "x": 250, "y": 420, "teamHint": 0 },
+    { "x": 420, "y": 515, "teamHint": 0 },
+    { "x": 640, "y": 330, "teamHint": 0 },
+    { "x": 900, "y": 330, "teamHint": 1 },
+    { "x": 1120, "y": 515, "teamHint": 1 },
+    { "x": 1290, "y": 420, "teamHint": 1 },
+    { "x": 1410, "y": 410, "teamHint": 1 }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "mole",
+  "displayName": "Mole",
+  "koreanName": "두더지",
+  "facing": "right",
+  "sourceMode": "reference_enhanced",
+  "upgradeDropInPath": "AssetPipeline/raw_highres/mole.png",
+  "fullSize": {
+    "w": 541,
+    "h": 424
+  },
+  "files": {
+    "full": "output/robots/mole/full.png",
+    "body": "output/robots/mole/body.png",
+    "turret": "output/robots/mole/turret.png",
+    "head_part": "output/robots/mole/head_part.png",
+    "dirt_mound": "output/robots/dirt_mound/full.png"
+  },
+  "parts": {
+    "body": {
+      "cropRect": {
+        "x": 0,
+        "y": 0,
+        "w": 541,
+        "h": 424
+      },
+      "pivotInFull": [
+        0.45,
+        0.56
+      ],
+      "turretCutApplied": true
+    },
+    "turret": {
+      "cropRect": {
+        "x": 49,
+        "y": 10,
+        "w": 221,
+        "h": 168
+      },
+      "pivotInFull": [
+        0.195,
+        0.31
+      ],
+      "pivotLocal": [
+        0.2556,
+        0.7229
+      ],
+      "muzzleLocal": [
+        0.9166,
+        0.155
+      ],
+      "muzzleInFull": [
+        0.465,
+        0.085
+      ]
+    },
+    "head_part": {
+      "cropRect": {
+        "x": 273,
+        "y": 124,
+        "w": 191,
+        "h": 156
+      },
+      "mode": "overlay_crop",
+      "pivotInFull": [
+        0.55,
+        0.48
+      ],
+      "pivotLocal": [
+        0.1285,
+        0.5097
+      ]
+    }
+  },
+  "pivots": {
+    "bodyCenter": [
+      0.45,
+      0.56
+    ],
+    "feetGroundY": 0.94,
+    "turretPivot": [
+      0.195,
+      0.31
+    ],
+    "muzzleTip": [
+      0.465,
+      0.085
+    ],
+    "headPivot": [
+      0.55,
+      0.48
+    ],
+    "jawPivot": [
+      0.73,
+      0.53
+    ],
+    "tailPivot": [
+      0.06,
+      0.65
+    ],
+    "eyePos": [
+      0.635,
+      0.425
+    ],
+    "nosePos": [
+      0.805,
+      0.495
+    ],
+    "clawPivots": [
+      {
+        "name": "nearClaw",
+        "pos": [
+          0.32,
+          0.64
+        ]
+      },
+      {
+        "name": "farClaw",
+        "pos": [
+          0.76,
+          0.62
+        ]
+      }
+    ],
+    "legPivots": [
+      {
+        "name": "hindNear",
+        "pos": [
+          0.11,
+          0.68
+        ]
+      },
+      {
+        "name": "frontNear",
+        "pos": [
+          0.32,
+          0.64
+        ]
+      },
+      {
+        "name": "frontFar",
+        "pos": [
+          0.76,
+          0.62
+        ]
+      }
+    ]
+  },
+  "weaponMount": {
+    "turretType": "dorsal_stubby_cannon",
+    "recoilPx": 10,
+    "aimMinDeg": -8,
+    "aimMaxDeg": 72
+  },
+  "motionHints": {
+    "gaitType": "scrabble_dig",
+    "locomotionMode": "burrower",
+    "strideCycleHz": 1.85,
+    "bodyBobPx": 5,
+    "bodyPitchDeg": 4.0,
+    "clawDigDeg": 24.0,
+    "roarEvent": "mole_sniff_pant",
+    "roarJawDeg": 6,
+    "roarHeadTiltDeg": -10,
+    "roarDurationSec": 0.8,
+    "idleFidgets": [
+      "nose_twitch",
+      "claw_scrape",
+      "dirt_rumble"
+    ],
+    "specialTriggers": [
+      "burrow_submerge",
+      "surface_pop_out",
+      "suffocation_pant"
+    ]
+  }
+}

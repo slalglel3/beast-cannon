@@ -1,0 +1,157 @@
+{
+  "id": "shark",
+  "displayName": "Shark",
+  "koreanName": "상어",
+  "facing": "right",
+  "sourceMode": "reference_enhanced",
+  "upgradeDropInPath": "AssetPipeline/raw_highres/shark.png",
+  "fullSize": {
+    "w": 600,
+    "h": 311
+  },
+  "files": {
+    "full": "output/robots/shark/full.png",
+    "body": "output/robots/shark/body.png",
+    "turret": "output/robots/shark/turret.png",
+    "head_part": "output/robots/shark/head_part.png"
+  },
+  "parts": {
+    "body": {
+      "cropRect": {
+        "x": 0,
+        "y": 0,
+        "w": 600,
+        "h": 311
+      },
+      "pivotInFull": [
+        0.52,
+        0.56
+      ],
+      "turretCutApplied": true
+    },
+    "turret": {
+      "cropRect": {
+        "x": 309,
+        "y": 10,
+        "w": 243,
+        "h": 97
+      },
+      "pivotInFull": [
+        0.615,
+        0.22
+      ],
+      "pivotLocal": [
+        0.2469,
+        0.6023
+      ],
+      "muzzleLocal": [
+        0.963,
+        0.1694
+      ],
+      "muzzleInFull": [
+        0.905,
+        0.085
+      ]
+    },
+    "head_part": {
+      "cropRect": {
+        "x": 411,
+        "y": 103,
+        "w": 179,
+        "h": 125
+      },
+      "mode": "overlay_crop",
+      "pivotInFull": [
+        0.71,
+        0.5
+      ],
+      "pivotLocal": [
+        0.0838,
+        0.42
+      ]
+    }
+  },
+  "pivots": {
+    "bodyCenter": [
+      0.52,
+      0.56
+    ],
+    "feetGroundY": 0.92,
+    "turretPivot": [
+      0.615,
+      0.22
+    ],
+    "muzzleTip": [
+      0.905,
+      0.085
+    ],
+    "headPivot": [
+      0.71,
+      0.5
+    ],
+    "jawPivot": [
+      0.76,
+      0.6
+    ],
+    "tailPivot": [
+      0.19,
+      0.51
+    ],
+    "eyePos": [
+      0.835,
+      0.515
+    ],
+    "finPivots": [
+      {
+        "name": "dorsal",
+        "pos": [
+          0.49,
+          0.34
+        ]
+      },
+      {
+        "name": "pectoralNear",
+        "pos": [
+          0.58,
+          0.64
+        ]
+      },
+      {
+        "name": "pectoralFar",
+        "pos": [
+          0.7,
+          0.72
+        ]
+      }
+    ]
+  },
+  "weaponMount": {
+    "turretType": "dorsal_harpoon_cannon",
+    "recoilPx": 10,
+    "aimMinDeg": -16,
+    "aimMaxDeg": 66
+  },
+  "motionHints": {
+    "gaitType": "lateral_s_wave_swim",
+    "locomotionMode": "aquatic",
+    "strideCycleHz": 1.45,
+    "bodyBobPx": 6,
+    "bodyPitchDeg": 5.0,
+    "tailWaveDeg": 22.0,
+    "finFlexDeg": 12.0,
+    "roarEvent": "shark_jaw_snap",
+    "roarJawDeg": 26,
+    "roarHeadTiltDeg": -5,
+    "roarDurationSec": 0.85,
+    "idleFidgets": [
+      "gill_pulse",
+      "pectoral_glide",
+      "tail_cruise",
+      "jaw_flash"
+    ],
+    "specialTriggers": [
+      "breach_leap_arc",
+      "bloodless_bleed_alert"
+    ]
+  }
+}

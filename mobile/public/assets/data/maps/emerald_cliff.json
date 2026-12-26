@@ -1,0 +1,36 @@
+{
+  "mapId": "emerald_cliff",
+  "displayName": "Emerald Coastal Cliff",
+  "width": 1536,
+  "height": 768,
+  "seed": 1001,
+  "baseWaterLevelY": 590,
+  "tideAmplitude": 34,
+  "abyssY": 760,
+  "waterBodies": [
+    { "id": "central_sea", "minX": 520, "maxX": 1020, "surfaceY": 590 }
+  ],
+  "boulders": [
+    { "id": "boulder_left_cliff", "x": 360, "y": 290, "radius": 24 },
+    { "id": "boulder_right_cliff", "x": 1165, "y": 310, "radius": 22 }
+  ],
+  "trees": [
+    { "id": "tree_1", "x": 160, "y": 320, "trunkHeight": 86 },
+    { "id": "tree_2", "x": 1360, "y": 335, "trunkHeight": 82 }
+  ],
+  "bushes": [
+    { "id": "bush_1", "x": 290, "y": 315, "radius": 32 },
+    { "id": "bush_2", "x": 1245, "y": 325, "radius": 32 },
+    { "id": "bush_3", "x": 455, "y": 420, "radius": 28 }
+  ],
+  "spawnPoints": [
+    { "x": 140, "y": 280, "teamHint": 0 },
+    { "x": 240, "y": 270, "teamHint": 0 },
+    { "x": 385, "y": 340, "teamHint": 0 },
+    { "x": 660, "y": 540, "teamHint": 0 },
+    { "x": 880, "y": 540, "teamHint": 1 },
+    { "x": 1140, "y": 350, "teamHint": 1 },
+    { "x": 1295, "y": 280, "teamHint": 1 },
+    { "x": 1410, "y": 295, "teamHint": 1 }
+  ]
+}
